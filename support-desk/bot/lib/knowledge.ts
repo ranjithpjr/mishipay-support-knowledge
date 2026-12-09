@@ -10,6 +10,7 @@ export type ReliedOnItem = {
 
 export type DraftReplyResult = {
   retailer: string | null;
+  product: string;
   page: string | null;
   symptom: string;
   issueKeys: string[];
@@ -279,6 +280,7 @@ function uniqueKeys(items: ReliedOnItem[]): string[] {
 function baseResult(symptom: string, draftReply: string, extra: Partial<DraftReplyResult> = {}): DraftReplyResult {
   return {
     retailer: null,
+    product: "Not stated on the page",
     page: null,
     symptom,
     issueKeys: [],
@@ -291,53 +293,110 @@ function baseResult(symptom: string, draftReply: string, extra: Partial<DraftRep
   };
 }
 
+const PRODUCT_GENERIC = new Set(["payment", "payments", "card", "terminal", "issue", "product"]);
+
+function productNames(body: string): string[] {
+  const names: string[] = [];
+  for (const line of sectionBody(body, "product").split("\n")) {
+    const trimmed = line.trim();
+    const table = trimmed.match(/^\|\s*([^|]+?)\s*\|/);
+    if (table) {
+      const cell = table[1].trim();
+      if (!cell || /^issue category$/i.test(cell) || /^-+$/.test(cell.replace(/[:| ]/g, ""))) continue;
+      names.push(cell);
+      continue;
+    }
+    const bullet = trimmed.match(/^[-*]\s+([^:]{2,80})/);
+    if (!bullet) continue;
+    const name = bullet[1].replace(/\*\*/g, "").trim();
+    if (name && !/^not set$/i.test(name)) names.push(name);
+  }
+  return [...new Set(names)];
+}
+
+export function productForSymptom(body: string, symptom: string): string {
+  const symptomNorm = norm(symptom);
+  const symptomTokens = new Set(contentTokens(symptom));
+  const matched = productNames(body).filter((name) => {
+    const label = norm(name);
+    if (label.length >= 3 && symptomNorm.includes(label)) return true;
+    const tokens = contentTokens(name).filter((token) => !PRODUCT_GENERIC.has(token));
+    return tokens.length > 0 && tokens.every((token) => symptomTokens.has(token));
+  });
+  return matched.length > 0 ? matched.join(", ") : "Not stated on the page";
+}
+
+function customerDraft(symptom: string, fixUnconfirmed: boolean, reliedOn: ReliedOnItem[]): string {
+  const reported = `Hello, thank you for reporting this: ${symptom.replace(/[.]+$/, "")}.`;
+  if (fixUnconfirmed) {
+    return `${reported} We do not have a confirmed fix, so this reply does not include repair steps.`;
+  }
+  const written = reliedOn.find((item) => !item.fixUnconfirmed);
+  if (!written) {
+    return `${reported} We do not have a confirmed fix, so this reply does not include repair steps.`;
+  }
+  return `${reported} The note we can repeat is: ${written.excerpt}`;
+}
+
+function actionSentence(excerpt: string): string {
+  const sentences = excerpt
+    .split(/(?<=\.)\s+/)
+    .map((sentence) => sentence.trim())
+    .filter((sentence) => sentence.length > 0);
+  const action = /asked|restart|reseat|reship|updated|forwarded|close the|click/i;
+  const chosen = sentences.find((sentence) => action.test(sentence)) ?? sentences[0] ?? excerpt;
+  const clause = chosen
+    .split(":")
+    .map((part) => part.trim())
+    .find((part) => action.test(part));
+  return (clause ?? chosen).replace(/[.]+$/, "");
+}
+
+function checkFirst(reliedOn: ReliedOnItem[], warning: string | null): string {
+  if (reliedOn.length === 0) {
+    return "The page does not state a check for this symptom.";
+  }
+  const action = /asked|restart|reseat|reship|updated|forwarded|close the|click/i;
+  const source = reliedOn.find((item) => action.test(item.excerpt)) ?? reliedOn[0];
+  const keys = source.issueKeys.length > 0 ? `${source.issueKeys.join(", ")}: ` : "";
+  const confirmed = source.fixUnconfirmed ? " The page does not confirm this as the fix." : "";
+  const closed = warning ? ` ${warning}` : "";
+  const lead = reliedOn.every((item) => item.fixUnconfirmed)
+    ? "No confirmed check is written on the page. "
+    : "";
+  return `${lead}${keys}${actionSentence(source.excerpt)}.${confirmed}${closed}`.replace(/\.\./g, ".");
+}
+
 function buildDraft(args: {
   retailer: string;
-  page: string;
+  product: string;
   symptom: string;
   reliedOn: ReliedOnItem[];
   matchedSection: "fixes" | "repeated" | "none";
   warning: string | null;
 }): string {
   const issueKeys = uniqueKeys(args.reliedOn);
-  const allUnconfirmed = args.reliedOn.length === 0 || args.reliedOn.every((item) => item.fixUnconfirmed);
-  const notAutomationSource = args.reliedOn.some((item) => /not an automation source/i.test(item.excerpt));
+  const fixUnconfirmed = args.reliedOn.length === 0 || args.reliedOn.every((item) => item.fixUnconfirmed);
   const lines = [
-    `Draft reply for ${args.retailer}.`,
-    `Symptom: ${args.symptom}.`,
-    `Source: ${args.page}. This draft uses only that page.`,
+    `Retailer: ${args.retailer}`,
+    `Product: ${args.product}`,
+    `Symptom: ${args.symptom}`,
+    `Fix unconfirmed: ${fixUnconfirmed ? "yes" : "no"}`,
     "",
+    "Cited issues:",
+    issueKeys.length > 0 ? issueKeys.join(", ") : "none",
+    "",
+    "Draft:",
+    customerDraft(args.symptom, fixUnconfirmed, args.reliedOn),
+    "",
+    "What to check first:",
+    checkFirst(args.reliedOn, args.warning),
   ];
-  if (args.matchedSection === "none" || args.reliedOn.length === 0) {
-    lines.push("No written fix on this page matches this symptom. The fix is unconfirmed. This draft does not invent a fix.");
-  } else if (args.matchedSection === "repeated") {
-    lines.push("The page lists repeated tickets for this symptom and does not record a written fix for it. The fix is unconfirmed. This draft does not invent a fix. The issue keys below are examples from those summaries, not a remedy.");
-  } else if (allUnconfirmed) {
-    lines.push("The fix is unconfirmed. This draft does not invent a fix.");
-  } else if (args.reliedOn.some((item) => item.fixUnconfirmed)) {
-    lines.push("Part of what the page records is unconfirmed. This draft does not invent a fix, and it does not treat an unconfirmed note as the remedy.");
-  } else {
-    lines.push("The page records a written fix. This draft does not add steps the page does not state.");
+  if (args.matchedSection === "repeated") {
+    lines.push("These issue keys are examples from the page, not a remedy.");
   }
-  if (notAutomationSource) {
+  if (args.reliedOn.some((item) => /not an automation source/i.test(item.excerpt))) {
     lines.push("The page says this is not an automation source. No steps are included.");
-  }
-  if (args.reliedOn.length > 0) {
-    lines.push("", "What the page records:");
-    for (const item of args.reliedOn) {
-      const keys = item.issueKeys.length > 0 ? item.issueKeys.join(", ") : "no issue key";
-      const flag = item.fixUnconfirmed ? " Unconfirmed on the page." : "";
-      lines.push(`- ${keys}: ${item.excerpt}${flag}`);
-    }
-  }
-  if (args.warning && args.matchedSection === "fixes") {
-    lines.push("", args.warning);
-  }
-  lines.push("", `Issue keys this draft relied on: ${issueKeys.length > 0 ? issueKeys.join(", ") : "none"}.`);
-  if (issueKeys.length > 0) {
-    lines.push("Open those issues before treating a fix as known. This draft did not call Jira, post a comment, or send email.");
-  } else {
-    lines.push("This draft did not call Jira, post a comment, or send email.");
   }
   return lines.join("\n");
 }
@@ -392,9 +451,11 @@ export function draftFromKnowledge(retailer: string, symptom: string): DraftRepl
   const warning = /do not treat a closed status as the remedy/i.test(fixesBody)
     ? "The page says: Do not treat a closed status as the remedy."
     : null;
+  const product = productForSymptom(page.body, safeSymptom);
+  const fixUnconfirmed = reliedOn.length === 0 || reliedOn.every((item) => item.fixUnconfirmed);
   const draftReply = buildDraft({
     retailer: page.title,
-    page: page.file,
+    product,
     symptom: safeSymptom,
     reliedOn,
     matchedSection,
@@ -402,10 +463,11 @@ export function draftFromKnowledge(retailer: string, symptom: string): DraftRepl
   });
   return {
     retailer: page.title,
+    product,
     page: page.file,
     symptom: safeSymptom,
     issueKeys: uniqueKeys(reliedOn),
-    fixUnconfirmed: reliedOn.length === 0 || reliedOn.every((item) => item.fixUnconfirmed),
+    fixUnconfirmed,
     matchedSection,
     candidates: [],
     draftReply,

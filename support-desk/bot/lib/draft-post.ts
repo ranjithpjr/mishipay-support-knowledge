@@ -45,31 +45,19 @@ export function draftChannelName(): string {
   return configured && configured.length > 0 ? configured : DRAFT_CHANNEL_NAME;
 }
 
+export function ticketLink(ticketKey: string): string {
+  return `https://mishipay.atlassian.net/browse/${ticketKey}`;
+}
+
 export function formatDraftMessage(input: {
   ticketKey: string;
-  retailer: string;
-  symptom: string;
   draftReply: string;
-  fixUnconfirmed: boolean;
 }): string {
-  return [
-    input.ticketKey,
-    `Retailer: ${input.retailer}`,
-    `Symptom: ${input.symptom}`,
-    `Fix unconfirmed: ${input.fixUnconfirmed ? "yes" : "no"}`,
-    "",
-    input.draftReply,
-  ].join("\n");
+  return [input.ticketKey, ticketLink(input.ticketKey), "", input.draftReply].join("\n");
 }
 
 function claimKey(ticketKey: string): string {
   return `support-draft:${ticketKey}`;
-}
-
-function redactHeader(value: string): string {
-  return value
-    .replace(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g, "[redacted]")
-    .replace(/(?:\+\d{1,3}[\s.-])?(?:\(?\d{3}\)?[\s.-])\d{3}[\s.-]\d{4}\b/g, "[redacted]");
 }
 
 function fromDraft(draft: DraftReplyResult, extra: Partial<DraftPostResult>): DraftPostResult {
@@ -138,13 +126,9 @@ export async function publishDraft(args: {
   }
 
   const draft = draftFromKnowledge(args.retailer, args.symptom);
-  const retailerName = draft.retailer ?? redactHeader(args.retailer);
   const text = formatDraftMessage({
     ticketKey,
-    retailer: retailerName,
-    symptom: draft.symptom,
     draftReply: draft.draftReply,
-    fixUnconfirmed: draft.fixUnconfirmed,
   });
 
   try {
