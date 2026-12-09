@@ -47,9 +47,27 @@ These are resolution-field names, not a description of the fix.
 
 ## Fixes written on the ticket
 
-- "Record Create Order Event Failed" repeats 88 times. One sampled ticket says the cause was latency on the payments side (SRV-115589). That cause was not confirmed on the rest of the group.
-- "You have new held messages" repeats 62 times. A root-cause field on one ticket in the group says promotional email (SRV-108805). Not re-checked on every copy.
-- Slow database-query ticket SRV-111062 exists (item-scan API). Not used as an automation source.
+- "Record Create Order Event Failed" repeats 88 times. One sampled ticket says the cause was latency on the payments side (SRV-115589). That cause was not confirmed on the rest of the group. The comment pass below re-checked the group.
+- "You have new held messages" repeats 62 times. A root-cause field on one ticket in the group says promotional email (SRV-108805). That ticket has no comment. The comment pass is below.
+- Slow database-query ticket SRV-111062 exists (item-scan API). The comment says it was an internal task followed up on an OCR, and the linked issue was closed. Not used as an automation source.
+
+## What the comments say
+
+Comment pass on 9 Dec 2026 (Asia/Calcutta). All **1,369** closed tickets were returned. **1,109** had at least one comment. **260** had none. On **14** tickets Jira returned only the newest 10 comments, and the older comments were not read.
+
+- **Create-order alert.** 88 tickets. 69 have at least one comment. Only [SRV-115589](https://mishipay.atlassian.net/browse/SRV-115589) states a cause: latency on the payments side. The other comments in the group that were read are acknowledgements or status changes. They do not repeat that cause.
+- **Held-message mail.** 62 tickets. 8 have a comment. None of those comments say the mail was a promotional email. [SRV-108805](https://mishipay.atlassian.net/browse/SRV-108805) has the root-cause field noted above and has no comment.
+- **Payment-captured alert.** 22 tickets. 10 have a comment. [SRV-108860](https://mishipay.atlassian.net/browse/SRV-108860) says the failure was on the test environment during kiosk testing, and that the change to handle it was deployed. The other comments in the group do not say that.
+- **Esper network alert.** [SRV-111442](https://mishipay.atlassian.net/browse/SRV-111442): the comment says it was a temporary device connectivity issue, the device was online, and the ticket was closed.
+- **Apple Pay certificate.** [SRV-122055](https://mishipay.atlassian.net/browse/SRV-122055): the comment says the expiring certificate was a test certificate used for Blooming Wear, Virgin Megastore, and Emma Sleep, that it is not required, and that the ticket was closed.
+- **Inventory pods restarting.** [SRV-110118](https://mishipay.atlassian.net/browse/SRV-110118): the comment says a data load was causing the inventory service to restart.
+- **Web app after a production push.** [SRV-806](https://mishipay.atlassian.net/browse/SRV-806): the comment says the root cause was still under investigation and the failure had not happened again. It relates to network interfaces not being rebuilt correctly after a production push. The web app has a change that shows a fallback button if there is a network error when switching to the basket.
+- **Same receipt twice.** [SRV-1462](https://mishipay.atlassian.net/browse/SRV-1462): the comment says the shopper got the same receipt email twice. There was one order and one payment.
+- **iOS currency on the receipt.** [SRV-969](https://mishipay.atlassian.net/browse/SRV-969): the comment says two currencies on the receipt were fixed on iOS, the fix was in test, and it would go to the app store after QA sign-off. The comments that were read do not say QA signed off.
+- **One-time FTC coupon applied to every basket.** [SRV-1507](https://mishipay.atlassian.net/browse/SRV-1507): a £7-off coupon with a minimum spend of £8, meant for one shopper at a Flying Tiger GB store, was applied to baskets automatically, including at store GB01037. The comment says the coupon was created from a document and that a test of the coupon itself had been confirmed as working. It does not say the automatic application was then removed.
+- **Account deletion.** [SRV-633](https://mishipay.atlassian.net/browse/SRV-633): the comment says the shopper account was removed. The name is not copied here.
+- **Refund change deployed.** [SRV-122084](https://mishipay.atlassian.net/browse/SRV-122084), filed on the MishiPay organization for a seventh heaven refund: the comment says the changes were deployed to production and asks for the store to verify. It does not say the store confirmed.
+- **Stated as fixed, method not written.** [SRV-114287](https://mishipay.atlassian.net/browse/SRV-114287) (payments stopped at all Flying Tiger stores). [SRV-113896](https://mishipay.atlassian.net/browse/SRV-113896) (boarding-pass scan, fixed by the development team). [SRV-108885](https://mishipay.atlassian.net/browse/SRV-108885) (payments down, fixed by the web app and payments teams). [SRV-911](https://mishipay.atlassian.net/browse/SRV-911) (a reported vulnerability, fixed some time earlier). [SRV-1456](https://mishipay.atlassian.net/browse/SRV-1456) (dashboard notifications, fixed). [SRV-1000](https://mishipay.atlassian.net/browse/SRV-1000): a popup was fixed and the comment says to update the app.
 
 ## Repeated issues
 

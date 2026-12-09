@@ -45,21 +45,25 @@ Most ServiceNow copies in the recent sample are closed as Done without a written
 
 ## Comment pass, 9 Dec 2026 (Asia/Calcutta)
 
-Jira still has **10,368** closed Flying Tiger tickets. This pass read comments on **1,961** of them.
+Jira still has **10,368** closed Flying Tiger tickets. Comments were read on **4,470** of them, in two slices.
 
-Read:
+First slice, **1,961** tickets:
 
 - Every closed ticket created from 1 Jan 2026 through 30 Sep 2026: **1,561** (780 in January–March, 345 in April–June, 436 in July–September).
 - **400** closed tickets created from 1 Oct 2026, keys [SRV-123483](https://mishipay.atlassian.net/browse/SRV-123483) through [SRV-124060](https://mishipay.atlassian.net/browse/SRV-124060).
 
 Of those 1,961, **1,783** had at least one comment and **178** had none. On **70** tickets Jira returned only the newest 10 comments. Older comments on those 70 were not read.
 
-Not read, and still **unconfirmed** from comments:
+Second slice, **2,509** tickets:
 
-- **7,954** closed tickets created before 1 Jan 2026 (2,056 created in 2025, and 5,898 created before 2025).
-- **453** closed tickets created on or after 1 Oct 2026 with a key after SRV-124060.
+- Every closed ticket created in 2025: **2,056**.
+- The remaining **453** created from 1 Oct 2026 with a key after SRV-124060, [SRV-124062](https://mishipay.atlassian.net/browse/SRV-124062) through [SRV-124749](https://mishipay.atlassian.net/browse/SRV-124749).
 
-Counts below are tickets inside this 1,961, not inside all 10,368. What those comments say:
+Of those 2,509, **2,464** had at least one comment and **45** had none. On **44** tickets only the newest 10 comments were returned.
+
+Not read: **5,898** closed tickets created before 1 Jan 2025 (2,113 created in 2024, and 3,785 created before 2024).
+
+Counts in the first list below are inside the 1,961, not inside all 10,368. What those comments say:
 
 - **Restart.** Comments ask the store to restart the kiosk and the card terminal, check the store internet connection, and restart the router ([SRV-122885](https://mishipay.atlassian.net/browse/SRV-122885)). On 37 tickets in this slice a comment says to turn the card terminal off for a few minutes by removing the battery and putting it back, and to say if the issue is still there ([SRV-122878](https://mishipay.atlassian.net/browse/SRV-122878)). Those are the steps the comment states. A later comment on some of the same tickets says the issue is resolved and the ticket is being closed. That close line does not say the restart or the battery step was the cause.
 - **Closed with no reply.** On 27 tickets a comment says there was no reply, so the ticket is being closed on the assumption that the issue is fixed ([SRV-123419](https://mishipay.atlassian.net/browse/SRV-123419)). That assumption is **unconfirmed**.
@@ -72,5 +76,22 @@ Counts below are tickets inside this 1,961, not inside all 10,368. What those co
 - **Offline price override.** [SRV-124007](https://mishipay.atlassian.net/browse/SRV-124007): one Flying Tiger offline order. Staff raised an item’s price with a price override and a promotion applied to the same item. The POS file then had a negative line discount and an incorrect price including tax. The comment says normal catalogue sales, promo-only transactions, online checkout, and non-Flying Tiger retailers were unaffected. The stated cause: during offline synchronisation the server rebuilt the basket and the promotion from `pricing_guidance`, which could still hold the original catalogue price instead of the overridden price, and that mismatch produced the wrong discount. The stated resolution: a server-side fix was deployed for Flying Tiger offline synchronisation. It uses the device’s promotion data when the rebuilt basket discount goes negative, and it uses the overridden selling price for that line. The comment says the fix does not change normal transactions.
 - **Worker logins.** On 38 tickets a comment says the users were created and that the worker id and PIN were attached on the ticket ([SRV-122879](https://mishipay.atlassian.net/browse/SRV-122879)). Those ids and PINs are not copied here.
 - **Large promotion baskets.** [SRV-120990](https://mishipay.atlassian.net/browse/SRV-120990): a large number of promotions, with a large number of items in the basket, is causing problems with the promotion calls. The comment says that if this is a test, use fewer than 10 items in one basket, and that an OCR was raised. The OCR outcome is not in the comments that were read.
+
+### Second slice (2025, and October–December 2026 after SRV-124060)
+
+Counts here are inside the 2,509.
+
+- **Card-terminal battery.** On 147 tickets a comment says to turn the card terminal off for a few minutes by removing the battery and putting it back, and to send a video and a timestamp if the issue is still there ([SRV-119764](https://mishipay.atlassian.net/browse/SRV-119764)). That is the step the comment states. It does not say the battery step was the cause.
+- **Router.** On 56 tickets a comment says to check the store internet connection and, if the issue is still there, restart the router ([SRV-120859](https://mishipay.atlassian.net/browse/SRV-120859)).
+- **Store called.** On 48 tickets a comment says the store was called. On [SRV-119814](https://mishipay.atlassian.net/browse/SRV-119814) the comment says the store was called and the issue was resolved. It does not say what was done on the call.
+- **Close with no reply.** On 3 tickets a comment closes the ticket because there was no reply and assumes the issue is fixed ([SRV-124088](https://mishipay.atlassian.net/browse/SRV-124088)). That assumption is **unconfirmed**.
+- **£25 limit.** [SRV-118714](https://mishipay.atlassian.net/browse/SRV-118714): the comment says the error had been resolved the day before, when the internet device was restarted several times, and asks whether it has happened again.
+- **Swollen battery.** On 5 tickets a comment asks for a photo of a swollen battery and says the terminal vendor asks for that photo before authorising a replacement ([SRV-119879](https://mishipay.atlassian.net/browse/SRV-119879)). A later comment on that ticket says a new terminal arrived, that replacement was also faulty, and another device was sent. Serial numbers, the tracking number, and the delivery address are not copied here.
+- **Printer cover.** [SRV-124586](https://mishipay.atlassian.net/browse/SRV-124586) is in this slice. The comment says the printer was detecting the inner cover as open, and asks the store to reseat the paper and close the inner Epson lid until both sides click. Store confirmation is not in the comments.
+- **Poslog promotions.** [SRV-119878](https://mishipay.atlassian.net/browse/SRV-119878): excess detail was removed from the poslog. The comment says the cause was promotions that had SKU codes attached to them, and that this was resolved on the MishiPay side.
+- **Cash-desk refunds.** [SRV-118132](https://mishipay.atlassian.net/browse/SRV-118132) and [SRV-118149](https://mishipay.atlassian.net/browse/SRV-118149): a new cash-desk application was deployed. The comment asks the store to try a refund and say if the problem is still there. A store confirmation is not in those comments.
+- **Age restriction.** On 18 tickets a comment says an item was updated to an age-restricted category and asks the store to verify ([SRV-118094](https://mishipay.atlassian.net/browse/SRV-118094), [SRV-118979](https://mishipay.atlassian.net/browse/SRV-118979)).
+- **Dashboard and till access.** Comments say dashboard access was created, cash-desk access was updated so a refund could be done, or worker users were created, and they ask the store to verify. Worker ids, PINs, and email addresses are not copied here. On 27 tickets the comment says the users were created. On 8 it says access was updated. On 2 it says dashboard access was created ([SRV-117801](https://mishipay.atlassian.net/browse/SRV-117801), [SRV-117953](https://mishipay.atlassian.net/browse/SRV-117953)).
+- **Payout download.** [SRV-119087](https://mishipay.atlassian.net/browse/SRV-119087): the comment says the payout download option is now visible on the dashboard and asks the store to verify.
 
 Anything not tied to a comment above is **unconfirmed**.
