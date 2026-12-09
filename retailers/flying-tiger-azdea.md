@@ -62,3 +62,13 @@ These are resolution-field names, not a description of the fix.
 7 further repeated summaries are not listed.
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+Comments were read on all **151** closed Flying tiger Azdea tickets. **131** had at least one comment and **20** had none. On **10** tickets only the newest 10 comments were returned. Names, email addresses, and receipt identifiers from those comments are not copied here.
+
+- **APOS posting.** [SRV-120138](https://mishipay.atlassian.net/browse/SRV-120138): the Kuwait move to APOS+ stopped halfway and orders were not posting. The comment says the changes were rolled back. A later comment from the store says it is fixed. [SRV-113580](https://mishipay.atlassian.net/browse/SRV-113580): files were reshipped for items that were not scanning. [SRV-113581](https://mishipay.atlassian.net/browse/SRV-113581): the items had been scanned more than once and were in the basket. A later comment says the screenshot is not a MishiPay self-checkout, and the ticket was closed. [SRV-113808](https://mishipay.atlassian.net/browse/SRV-113808): sales were in the MishiPay database and the files were not on the FTP for the APOS import. The comment asks for those files to be uploaded. This ticket has 14 comments, and only the newest 10 were returned.
+- **Double charge.** [SRV-115820](https://mishipay.atlassian.net/browse/SRV-115820): both payments were failed with the reason reversed, so a deduction would have been credited back.
+- **Dashboard password.** [SRV-113937](https://mishipay.atlassian.net/browse/SRV-113937): a dashboard password-reset link was sent. The user said the link was expired or invalid, and another link was sent. The comments do not say the login then worked.
+- **Price file.** [SRV-123422](https://mishipay.atlassian.net/browse/SRV-123422): the comment says the import DAG will be run once the file is updated. It does not say the DAG was run.
+- **Missing sales.** [SRV-120632](https://mishipay.atlassian.net/browse/SRV-120632): the only comment says the issue is being looked into. No resolution is stated.

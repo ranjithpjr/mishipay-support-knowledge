@@ -59,3 +59,12 @@ These are resolution-field names, not a description of the fix.
 12. **2 tickets.** summary withheld (personal data risk). Examples: [SRV-115456](https://mishipay.atlassian.net/browse/SRV-115456), [SRV-115457](https://mishipay.atlassian.net/browse/SRV-115457).
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+Comments were read on all **116** closed MLSE tickets. **100** had at least one comment and **16** had none. On **9** tickets only the newest 10 comments were returned. Names, email addresses, phone numbers, postal addresses, and gift-card numbers from those comments are not copied here.
+
+- **BOGO at the cash desk.** [SRV-117767](https://mishipay.atlassian.net/browse/SRV-117767): a comment says the settings were updated and the discounts should work, and asks the store to verify. A later comment from the store says it is working. [SRV-123963](https://mishipay.atlassian.net/browse/SRV-123963): the close thanks the store for confirming the issue was resolved. The comment does not describe the change.
+- **Gift card.** [SRV-117577](https://mishipay.atlassian.net/browse/SRV-117577): the comment asks for the order, the device, a video, and whether the gift-card charge should be reversed. It does not say the charge was reversed. Other gift-card tickets in this set say they are duplicates of a linked working ticket ([SRV-117575](https://mishipay.atlassian.net/browse/SRV-117575)).
+- **YellowDog sales file.** [SRV-118778](https://mishipay.atlassian.net/browse/SRV-118778) has 38 comments, and only the newest 10 were returned. The newest comment says the issue is resolved and the ticket is being closed. It does not describe the change. The older comments were not read.
+- **Black Friday BOGO memo.** [SRV-120600](https://mishipay.atlassian.net/browse/SRV-120600): the only comment says the team is looking into it. No resolution is stated.

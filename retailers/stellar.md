@@ -64,3 +64,15 @@ These are resolution-field names, not a description of the fix.
    Root cause field on one ticket in the group: refund processed
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **187** closed Stellar tickets. The table in the README still shows the earlier extract’s 186. **185** had at least one comment and **2** had none. On **11** tickets only the newest 10 comments were returned. Names, email addresses, phone numbers, and postal addresses from those comments are not copied here.
+
+- **Refunds.** On 78 tickets a comment says the refund was initiated and the amount will be credited to the source account in the next 10 business days ([SRV-111404](https://mishipay.atlassian.net/browse/SRV-111404)). On [SRV-111569](https://mishipay.atlassian.net/browse/SRV-111569) a later comment says the refund has been processed.
+- **Wrong shelf price.** [SRV-109075](https://mishipay.atlassian.net/browse/SRV-109075): the comment says the system cannot refund a wrong price. A later comment says the inventory price was 20.99 and the shelf ticket in the store was 17.99. The comments do not say a refund was issued.
+- **Esper network alerts.** Comments on these alerts say the device is online. On [SRV-111455](https://mishipay.atlassian.net/browse/SRV-111455) and [SRV-111461](https://mishipay.atlassian.net/browse/SRV-111461) the comment calls it a false alarm and closes the ticket.
+- **Kiosk restart.** [SRV-111823](https://mishipay.atlassian.net/browse/SRV-111823): the comment says to restart the kiosk with the reset button on the back, toward the top right, using a small pin. The ticket was then closed so later updates would stay on [SRV-111838](https://mishipay.atlassian.net/browse/SRV-111838). The comment does not say the restart fixed it.
+- **Store flags.** [SRV-117922](https://mishipay.atlassian.net/browse/SRV-117922): the comment says every Stellar store was marked active false and demo true.
+- **Poslog.** [SRV-110299](https://mishipay.atlassian.net/browse/SRV-110299): a comment says the error was raised internally, and the ticket was closed. The comments do not describe the change.
+- **Airport staff discount file.** [SRV-110409](https://mishipay.atlassian.net/browse/SRV-110409): the promotion file upload failed and the alert was turned into a ticket. A later comment is an import log that says inventory imported successfully. It does not say the promotion file itself uploaded.

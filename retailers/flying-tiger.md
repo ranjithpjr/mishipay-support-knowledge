@@ -45,7 +45,7 @@ Most ServiceNow copies in the recent sample are closed as Done without a written
 
 ## Comment pass, 9 Dec 2026 (Asia/Calcutta)
 
-Jira still has **10,368** closed Flying Tiger tickets. Comments were read on **4,470** of them, in two slices.
+Jira still has **10,368** closed Flying Tiger tickets. Comments were read on **6,583** of them, in three slices.
 
 First slice, **1,961** tickets:
 
@@ -61,7 +61,33 @@ Second slice, **2,509** tickets:
 
 Of those 2,509, **2,464** had at least one comment and **45** had none. On **44** tickets only the newest 10 comments were returned.
 
-Not read: **5,898** closed tickets created before 1 Jan 2025 (2,113 created in 2024, and 3,785 created before 2024).
+### Third slice (2024)
+
+Every closed ticket created in 2024: **2,113** (1,237 from 1 Jan through 30 Jun, 876 from 1 Jul through 31 Dec). **1,988** had at least one comment and **125** had none. On **16** tickets only the newest 10 comments were returned.
+
+Counts here are inside the 2,113.
+
+- **Double charge.** On 59 tickets a comment says the refund was initiated and the amount will be credited to the source account in the next 3 business days ([SRV-117531](https://mishipay.atlassian.net/browse/SRV-117531)). On 19 tickets a comment says the refund for the second charge was initiated and will show on the customer account in 3 to 5 working days ([SRV-114724](https://mishipay.atlassian.net/browse/SRV-114724)).
+- **Closed with no reply.** On 26 tickets a comment says there was no response, so the ticket is being closed on the assumption that the issue is resolved ([SRV-116241](https://mishipay.atlassian.net/browse/SRV-116241)). That assumption is **unconfirmed**. On that same ticket the earlier comment says the inventory file sent two prices for one product, 2 and 2.5, and the import kept 2.5 because it came first and treated the other price as a duplicate.
+- **Device application.** On 38 tickets a comment says an issue with the device application has been resolved and the cash till should be operational ([SRV-115352](https://mishipay.atlassian.net/browse/SRV-115352)). On that ticket the cash desk was asking for a 6-digit code, and an earlier comment gives the activation code 400561.
+- **Refund QR.** On 14 tickets a comment says a fix was deployed and refunds can be done by scanning the QR code ([SRV-114897](https://mishipay.atlassian.net/browse/SRV-114897)).
+- **Payments restored.** On 11 tickets a comment says payment services had stopped and transactions were not going through, that this has been fixed, and that the tills were taking payments again ([SRV-115758](https://mishipay.atlassian.net/browse/SRV-115758)). The comment does not describe the change that fixed it.
+- **Cash change amount.** [SRV-115552](https://mishipay.atlassian.net/browse/SRV-115552): the till was not showing the change amount on cash transactions. The comment says the cause was an error in the system and that this has been fixed.
+- **Store called.** On 12 tickets a comment says the store was called and the issue was resolved ([SRV-115203](https://mishipay.atlassian.net/browse/SRV-115203)). It does not say what was done on the call.
+- **FTC operations confirmation.** On 6 tickets a comment closes the ticket because Flying Tiger operations confirmed the issue was fixed ([SRV-117744](https://mishipay.atlassian.net/browse/SRV-117744)). The comment does not describe the fix.
+- **Card-terminal battery.** On 7 tickets a comment says to unplug the power cable once the battery is fully charged, remove the battery for about 20 minutes, put it back, and report how the terminal behaves ([SRV-116530](https://mishipay.atlassian.net/browse/SRV-116530)). That is the step the comment states. [SRV-117729](https://mishipay.atlassian.net/browse/SRV-117729) gives the same battery step and is then closed because no reply arrived. That close is **unconfirmed**. [SRV-116638](https://mishipay.atlassian.net/browse/SRV-116638): a comment says a new battery would be sent, and a later comment says the battery was replaced. The tracking number is not copied here.
+- **Router.** [SRV-116574](https://mishipay.atlassian.net/browse/SRV-116574): the devices were offline, and a Teams conversation identified a faulty shop-floor Wi-Fi router. [SRV-117484](https://mishipay.atlassian.net/browse/SRV-117484): the comment says the failure-to-connect message comes from an internet fluctuation, and that restarting the Wi-Fi router or the app will clear it.
+- **Printer.** [SRV-115517](https://mishipay.atlassian.net/browse/SRV-115517): unplug the cables and plug them back, and check that the printer shows a green light and has paper. A later comment says receipts not printing was resolved with a restart. [SRV-115198](https://mishipay.atlassian.net/browse/SRV-115198): the store was called and the steps tried did not restore printing, the comment says the device is faulty, and a later comment says the printer was replaced.
+- **Item search.** On 7 tickets a comment says cash-desk item search needs the full barcode, and that an item id will not work ([SRV-115944](https://mishipay.atlassian.net/browse/SRV-115944)). The comment says a change for this was still in progress.
+- **Discount prices on self-checkout.** On 6 tickets a comment says the product catalogue was disabled and that this should resolve new discount prices not showing ([SRV-116033](https://mishipay.atlassian.net/browse/SRV-116033)).
+- **Promotions.** On 11 tickets a comment says the promotions are working normally ([SRV-116396](https://mishipay.atlassian.net/browse/SRV-116396)). On 4 tickets a comment says the staff-discount barcode was checked and is working on non-promotional items ([SRV-116061](https://mishipay.atlassian.net/browse/SRV-116061)).
+- **Offline kiosk promotion.** [SRV-116037](https://mishipay.atlassian.net/browse/SRV-116037): the comment says to scan every item and then choose Finish and Pay while the cause was being checked. A later comment says the cause was found, a new kiosk version was released, and the offline-mode promotion fix was in place. The kiosks were on online mode at that point. The last comment says the offline-mode promotion issue is fixed and would be deployed on all GB kiosks after the promotion offer closed.
+- **Shift close.** [SRV-116119](https://mishipay.atlassian.net/browse/SRV-116119): during cash-up the denomination page did not appear. After a call with the store the shift closed on the system. The comment says the cause is an error when the shift close syncs the offline database.
+- **Age restriction.** [SRV-115212](https://mishipay.atlassian.net/browse/SRV-115212): the items were not in the age-restriction category, and a later comment says they were added. [SRV-115245](https://mishipay.atlassian.net/browse/SRV-115245): the item was added, and the comment says the source file should mark it age-restricted so it does not have to be added by hand. [SRV-115461](https://mishipay.atlassian.net/browse/SRV-115461): the items were not in the AX age-restriction file. [SRV-115516](https://mishipay.atlassian.net/browse/SRV-115516): the age-restriction alert has no sound. The comment says that is the current design, and a sound would be a feature request through Flying Tiger.
+- **Dashboard and worker access.** On 32 tickets a comment says the users were created and that the worker id and PIN were on the ticket ([SRV-117194](https://mishipay.atlassian.net/browse/SRV-117194)). Those ids and PINs are not copied here. On 8 tickets a comment says the named worker ids were disabled ([SRV-116552](https://mishipay.atlassian.net/browse/SRV-116552)). The ids are not copied here. On 9 tickets a comment says the dashboard was updated and asks the store to verify ([SRV-116243](https://mishipay.atlassian.net/browse/SRV-116243)). [SRV-114880](https://mishipay.atlassian.net/browse/SRV-114880): the Norway Stripe payout of 266.50 was visible on the dashboard.
+- **Degraded performance.** [SRV-115075](https://mishipay.atlassian.net/browse/SRV-115075): a comment says there was a store-wide performance problem the day before and that it has been resolved. It does not describe the change.
+
+Not read: **3,785** closed tickets created before 1 Jan 2024.
 
 Counts in the first list below are inside the 1,961, not inside all 10,368. What those comments say:
 

@@ -51,3 +51,13 @@ These are resolution-field names, not a description of the fix.
 8. **2 tickets.** Mishipay: Purchase Receipt. Examples: [SRV-117920](https://mishipay.atlassian.net/browse/SRV-117920), [SRV-117622](https://mishipay.atlassian.net/browse/SRV-117622).
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+Comments were read on all **92** closed My Saloon tickets. **91** had at least one comment and **1** had none. On **3** tickets only the newest 10 comments were returned. Street addresses, phone numbers, email addresses, and account names from those comments are not copied here.
+
+Most of these tickets are new-account and new-location requests. Where a comment states the result, the store was created and a QR code was shared, or dashboard access was updated.
+
+- [SRV-117285](https://mishipay.atlassian.net/browse/SRV-117285): QR codes were created for stores MSS1054 and MSS1055, and the comment says the stores were created and the QR code was shared.
+- [SRV-115538](https://mishipay.atlassian.net/browse/SRV-115538): access to the new stores was updated. The comment says to click “refresh store listing” so the stores appear.
+- [SRV-113670](https://mishipay.atlassian.net/browse/SRV-113670): the comment says the store will be created and the QR code sent, and a later comment attaches the store QR codes.
