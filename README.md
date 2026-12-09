@@ -124,3 +124,42 @@ Names are the organization strings in Jira, including `Loves`, `eventnetwork.com
 - Flying Tiger category totals, which do not add up to 10,368.
 - Whether `Flying tiger Azdea` is the same retailer as Flying Tiger.
 - Empty-organization tickets whose summaries mention Decathlon or OnePay. See [unassigned.md](retailers/unassigned.md). They are not filed under Decathlon.
+
+## Support Desk agent
+
+The agent in [support-desk](support-desk/) drafts a reply from the matching retailer page. It reads this repository only. It does not call Jira, post a comment, or send email. If the page does not confirm a fix, the draft says so.
+
+From this repository:
+
+```bash
+cd support-desk
+npx --yes "@grok/agent-sdk@0.7.8" tool call draft-reply --input '{"retailer":"Flying Tiger","symptom":"kiosk card terminal not taking payment"}'
+```
+
+Example: Flying Tiger, kiosk card terminal not taking payment, with the comment on SRV-124749. The draft uses that comment and `retailers/flying-tiger.md`. Product is Kiosk. It cites SRV-124749, SRV-124648, and SRV-124623. Jyoti Jha wrote “Could we connect to troubleshoot this issue?” The draft says that comment states the next step: connect to troubleshoot. The fix is unconfirmed, so the sendable reply does not include repair steps. The page’s restart note on SRV-124623 stays unconfirmed.
+
+```text
+Retailer: Flying Tiger
+Product: Kiosk
+Symptom: kiosk card terminal not taking payment
+Fix unconfirmed: yes
+
+Cited issues:
+SRV-124749, SRV-124648, SRV-124623
+
+Ticket comments:
+Jyoti Jha: Could we connect to troubleshoot this issue?
+This comment states the next step: connect to troubleshoot. It does not state a confirmed fix.
+
+Draft:
+Hello, thank you for reporting this: kiosk card terminal not taking payment. We do not have a confirmed fix, so this reply does not include repair steps. The next step written in the ticket comment is: connect to troubleshoot.
+
+What to check first:
+Jyoti Jha's comment states the next step: connect to troubleshoot. No confirmed check is written on the page. SRV-124623: support asked the store to restart the terminal and the kiosk. The page does not confirm this as the fix. The page says: Do not treat a closed status as the remedy.
+```
+
+To open the local playground, run `npx --yes "@grok/agent-sdk@0.7.8" dev` from `support-desk` and ask the same question. A model reply needs a Cursor credential. The tool call above does not.
+
+When a new SRV ticket arrives, the hosted schedule `srv-watch` reads Jira every five minutes and posts the draft to the private Slack channel `support-drafts`. It reads the ticket comments and the retailer page. The message contains the ticket key and link, the retailer, the product, the symptom, the comments, a short reply, what to check first, the cited issue keys, and whether the fix is unconfirmed. When a comment states the next step, the draft says so. The read uses the ticket summary, the Organizations field, and the comment text. It does not comment on a ticket, transition it, or edit it. A ticket key that was already posted is skipped. The same draft can be sent by hand to `POST /v1/channels/srv-ticket/ticket` or `post-draft` with `ticketKey`, `retailer`, and `symptom`.
+
+A ticket is tracked after that draft is posted. On later runs the schedule searches SRV issues updated since the last check. For a tracked ticket it reads comments and the field history, and compares them with the comment ids and field changes it stored. A new comment or field change is posted to `support-drafts` with what changed and a suggestion taken only from that comment and the retailer page. The person named is the new assignee when the assignee field changed, otherwise the current assignee, otherwise the comment author. The post tags a Slack user when one profile email matches, or when one Slack real name or display name is exactly the same. If nobody matches, or more than one person matches, the post writes the Jira name and does not tag. Description text is not included. The schedule does not comment on or edit the ticket.
