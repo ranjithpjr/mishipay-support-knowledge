@@ -124,3 +124,36 @@ Names are the organization strings in Jira, including `Loves`, `eventnetwork.com
 - Flying Tiger category totals, which do not add up to 10,368.
 - Whether `Flying tiger Azdea` is the same retailer as Flying Tiger.
 - Empty-organization tickets whose summaries mention Decathlon or OnePay. See [unassigned.md](retailers/unassigned.md). They are not filed under Decathlon.
+
+## Support Desk agent
+
+The agent in [support-desk](support-desk/) drafts a reply from the matching retailer page. It reads this repository only. It does not call Jira, post a comment, or send email. If the page does not confirm a fix, the draft says so.
+
+From this repository:
+
+```bash
+cd support-desk
+npx --yes "@grok/agent-sdk@0.7.8" tool call draft-reply --input '{"retailer":"Flying Tiger","symptom":"kiosk card terminal not taking payment"}'
+```
+
+Example: Flying Tiger, kiosk card terminal not taking payment. The draft uses `retailers/flying-tiger.md`. It relies on SRV-124749, SRV-124648, and SRV-124623. The fix is unconfirmed.
+
+```text
+Draft reply for Flying Tiger.
+Symptom: kiosk card terminal not taking payment.
+Source: retailers/flying-tiger.md. This draft uses only that page.
+
+The fix is unconfirmed. This draft does not invent a fix.
+
+What the page records:
+- SRV-124749: Card terminal not taking payment: the only comment is a request to connect and troubleshoot. No fix is written. Resolution field: Done. Unconfirmed on the page.
+- SRV-124648: New card terminal fitted but not taking payment: the comment says the store was called and it was a device setup issue, then resolved. The setup steps are not written. Unconfirmed on the page.
+- SRV-124623: Network error, payments over £25 refused, store GB01064: support asked the store to restart the terminal and the kiosk. The store later said the devices were working. The restart was the advice given. It is unconfirmed as the cause. Unconfirmed on the page.
+
+The page says: Do not treat a closed status as the remedy.
+
+Issue keys this draft relied on: SRV-124749, SRV-124648, SRV-124623.
+Open those issues before treating a fix as known. This draft did not call Jira, post a comment, or send email.
+```
+
+To open the local playground, run `npx --yes "@grok/agent-sdk@0.7.8" dev` from `support-desk` and ask the same question. A model reply needs a Cursor credential. The tool call above does not.
