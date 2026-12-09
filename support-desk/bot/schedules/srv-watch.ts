@@ -1,23 +1,9 @@
 import { defineSchedule } from "@grok/agent-sdk/schedules";
 import { publishDraft } from "../lib/draft-post.js";
+import { fetchTicketComments, mcpPayload } from "../lib/jira-comments.js";
 import { WATCH_LIMIT, watchNewSrvTickets } from "../lib/srv-watch.js";
 
 const SITE = "mishipay.atlassian.net";
-
-function searchText(result: {
-  content: Array<{ type: string; text?: string }>;
-  isError?: boolean;
-  structuredContent?: Record<string, unknown>;
-}): unknown {
-  if (result.isError) {
-    const text = result.content.map((item) => item.text ?? "").join(" ").trim();
-    throw new Error(text.slice(0, 300) || "jira_search_failed");
-  }
-  if (result.structuredContent) return result.structuredContent;
-  const text = result.content.find((item) => item.type === "text" && item.text)?.text;
-  if (!text) return { issues: [] };
-  return JSON.parse(text) as unknown;
-}
 
 export default defineSchedule({
   cron: "*/5 * * * *",
@@ -32,7 +18,7 @@ export default defineSchedule({
           fields: ["summary", "created", "customfield_10004"],
           view: "full",
         });
-        return searchText(result);
+        return mcpPayload(result);
       },
       publish: (ticket) =>
         publishDraft({
@@ -41,6 +27,11 @@ export default defineSchedule({
           symptom: ticket.symptom,
           slack: host.slack,
           kv: host.kv,
+          loadComments: (ticketKey) =>
+            fetchTicketComments(
+              (toolName, args) => host.mcp.callTool("jira", toolName, args),
+              ticketKey,
+            ),
         }),
     });
     console.log(

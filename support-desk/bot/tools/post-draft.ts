@@ -1,10 +1,11 @@
 import { defineTool } from "@grok/agent-sdk/tools";
 import * as z from "zod/v4";
 import { publishDraft } from "../lib/draft-post.js";
+import { fetchTicketComments } from "../lib/jira-comments.js";
 
 export default defineTool({
   description:
-    "Draft a reply for a new SRV ticket from the retailer page and post that draft to the private Slack channel support-drafts. Include the ticket key, retailer, symptom, and draft. Does not call Jira, post a Jira comment, transition a ticket, or send email. Says when the fix is unconfirmed and does not invent a fix. Posting the same ticket key again does not send a second Slack message.",
+    "Draft a reply for a new SRV ticket from the ticket comments and the retailer page, then post that draft to the private Slack channel support-drafts. Reads comments only. Does not post a Jira comment, transition a ticket, or send email. Says when a comment states the next step and when the fix is unconfirmed. Does not invent a fix. Posting the same ticket key again does not send a second Slack message.",
   effect: "idempotent",
   execution: "server",
   inputSchema: z.object({
@@ -19,6 +20,8 @@ export default defineTool({
       symptom,
       slack: ctx.host.slack,
       kv: ctx.host.kv,
+      loadComments: (key) =>
+        fetchTicketComments((toolName, args) => ctx.host.mcp.callTool("jira", toolName, args), key),
     });
   },
 });

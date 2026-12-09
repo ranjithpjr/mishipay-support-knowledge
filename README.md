@@ -136,7 +136,7 @@ cd support-desk
 npx --yes "@grok/agent-sdk@0.7.8" tool call draft-reply --input '{"retailer":"Flying Tiger","symptom":"kiosk card terminal not taking payment"}'
 ```
 
-Example: Flying Tiger, kiosk card terminal not taking payment. The draft uses `retailers/flying-tiger.md`. Product is Kiosk. It cites SRV-124749, SRV-124648, and SRV-124623. The fix is unconfirmed, so the sendable reply does not include repair steps. The only check quoted from the page is the unconfirmed restart note on SRV-124623.
+Example: Flying Tiger, kiosk card terminal not taking payment, with the comment on SRV-124749. The draft uses that comment and `retailers/flying-tiger.md`. Product is Kiosk. It cites SRV-124749, SRV-124648, and SRV-124623. Jyoti Jha wrote “Could we connect to troubleshoot this issue?” The draft says that comment states the next step: connect to troubleshoot. The fix is unconfirmed, so the sendable reply does not include repair steps. The page’s restart note on SRV-124623 stays unconfirmed.
 
 ```text
 Retailer: Flying Tiger
@@ -147,13 +147,17 @@ Fix unconfirmed: yes
 Cited issues:
 SRV-124749, SRV-124648, SRV-124623
 
+Ticket comments:
+Jyoti Jha: Could we connect to troubleshoot this issue?
+This comment states the next step: connect to troubleshoot. It does not state a confirmed fix.
+
 Draft:
-Hello, thank you for reporting this: kiosk card terminal not taking payment. We do not have a confirmed fix, so this reply does not include repair steps.
+Hello, thank you for reporting this: kiosk card terminal not taking payment. We do not have a confirmed fix, so this reply does not include repair steps. The next step written in the ticket comment is: connect to troubleshoot.
 
 What to check first:
-No confirmed check is written on the page. SRV-124623: support asked the store to restart the terminal and the kiosk. The page does not confirm this as the fix. The page says: Do not treat a closed status as the remedy.
+Jyoti Jha's comment states the next step: connect to troubleshoot. No confirmed check is written on the page. SRV-124623: support asked the store to restart the terminal and the kiosk. The page does not confirm this as the fix. The page says: Do not treat a closed status as the remedy.
 ```
 
 To open the local playground, run `npx --yes "@grok/agent-sdk@0.7.8" dev` from `support-desk` and ask the same question. A model reply needs a Cursor credential. The tool call above does not.
 
-When a new SRV ticket arrives, the hosted schedule `srv-watch` reads Jira every five minutes and posts the draft to the private Slack channel `support-drafts`. The message contains the ticket key, the retailer, the symptom, the draft, and whether the fix is unconfirmed. The read uses the ticket summary and the Organizations field. It does not comment on a ticket, transition it, or edit it. A ticket key that was already posted is skipped. The same draft can be sent by hand to `POST /v1/channels/srv-ticket/ticket` or `post-draft` with `ticketKey`, `retailer`, and `symptom`.
+When a new SRV ticket arrives, the hosted schedule `srv-watch` reads Jira every five minutes and posts the draft to the private Slack channel `support-drafts`. It reads the ticket comments and the retailer page. The message contains the ticket key and link, the retailer, the product, the symptom, the comments, a short reply, what to check first, the cited issue keys, and whether the fix is unconfirmed. When a comment states the next step, the draft says so. The read uses the ticket summary, the Organizations field, and the comment text. It does not comment on a ticket, transition it, or edit it. A ticket key that was already posted is skipped. The same draft can be sent by hand to `POST /v1/channels/srv-ticket/ticket` or `post-draft` with `ticketKey`, `retailer`, and `symptom`.

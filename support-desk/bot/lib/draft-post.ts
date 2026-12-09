@@ -1,5 +1,6 @@
 import { supportsKvCas, type HostKvApi, type HostSlackClient } from "@grok/agent-sdk";
 import { draftFromKnowledge, type DraftReplyResult } from "./knowledge.js";
+import type { TicketComment } from "./ticket-comments.js";
 
 export const DRAFT_CHANNEL_NAME = "support-drafts";
 
@@ -90,6 +91,7 @@ export async function publishDraft(args: {
   slack: HostSlackClient;
   kv: HostKvApi;
   poster?: SlackPoster;
+  loadComments?: (ticketKey: string) => Promise<TicketComment[]>;
 }): Promise<DraftPostResult> {
   const ticketKey = normalizeTicketKey(args.ticketKey);
   const channel = draftChannelName();
@@ -125,7 +127,22 @@ export async function publishDraft(args: {
     await args.kv.put(claimKey(ticketKey), { status: "posting", channel });
   }
 
-  const draft = draftFromKnowledge(args.retailer, args.symptom);
+  let comments: TicketComment[] | undefined;
+  if (args.loadComments) {
+    try {
+      comments = await args.loadComments(ticketKey);
+    } catch {
+      await args.kv.delete(claimKey(ticketKey));
+      const unread = draftFromKnowledge(args.retailer, args.symptom);
+      return fromDraft(unread, {
+        ticketKey,
+        channel,
+        slackError: "comment_read_failed",
+        draftReply: `${unread.draftReply}\n\nTicket comments could not be read, so nothing was posted.`,
+      });
+    }
+  }
+  const draft = draftFromKnowledge(args.retailer, args.symptom, comments);
   const text = formatDraftMessage({
     ticketKey,
     draftReply: draft.draftReply,

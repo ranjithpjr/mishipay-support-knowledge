@@ -1,6 +1,12 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import {
+  commentSection,
+  latestNextStep,
+  type CommentNextStep,
+  type TicketComment,
+} from "./ticket-comments.js";
 
 export type ReliedOnItem = {
   issueKeys: string[];
@@ -326,16 +332,25 @@ export function productForSymptom(body: string, symptom: string): string {
   return matched.length > 0 ? matched.join(", ") : "Not stated on the page";
 }
 
-function customerDraft(symptom: string, fixUnconfirmed: boolean, reliedOn: ReliedOnItem[]): string {
+function customerDraft(
+  symptom: string,
+  fixUnconfirmed: boolean,
+  reliedOn: ReliedOnItem[],
+  nextStep: CommentNextStep | null,
+): string {
   const reported = `Hello, thank you for reporting this: ${symptom.replace(/[.]+$/, "")}.`;
+  const step =
+    nextStep && !nextStep.internal
+      ? ` The next step written in the ticket comment is: ${nextStep.step}.`
+      : "";
   if (fixUnconfirmed) {
-    return `${reported} We do not have a confirmed fix, so this reply does not include repair steps.`;
+    return `${reported} We do not have a confirmed fix, so this reply does not include repair steps.${step}`;
   }
   const written = reliedOn.find((item) => !item.fixUnconfirmed);
   if (!written) {
-    return `${reported} We do not have a confirmed fix, so this reply does not include repair steps.`;
+    return `${reported} We do not have a confirmed fix, so this reply does not include repair steps.${step}`;
   }
-  return `${reported} The note we can repeat is: ${written.excerpt}`;
+  return `${reported} The note we can repeat is: ${written.excerpt}${step}`;
 }
 
 function actionSentence(excerpt: string): string {
@@ -352,9 +367,12 @@ function actionSentence(excerpt: string): string {
   return (clause ?? chosen).replace(/[.]+$/, "");
 }
 
-function checkFirst(reliedOn: ReliedOnItem[], warning: string | null): string {
+function checkFirst(reliedOn: ReliedOnItem[], warning: string | null, nextStep: CommentNextStep | null): string {
+  const fromComment = nextStep
+    ? `${nextStep.author}'s comment states the next step: ${nextStep.step}. `
+    : "";
   if (reliedOn.length === 0) {
-    return "The page does not state a check for this symptom.";
+    return `${fromComment}The page does not state a check for this symptom.`.trim();
   }
   const action = /asked|restart|reseat|reship|updated|forwarded|close the|click/i;
   const source = reliedOn.find((item) => action.test(item.excerpt)) ?? reliedOn[0];
@@ -364,7 +382,7 @@ function checkFirst(reliedOn: ReliedOnItem[], warning: string | null): string {
   const lead = reliedOn.every((item) => item.fixUnconfirmed)
     ? "No confirmed check is written on the page. "
     : "";
-  return `${lead}${keys}${actionSentence(source.excerpt)}.${confirmed}${closed}`.replace(/\.\./g, ".");
+  return `${fromComment}${lead}${keys}${actionSentence(source.excerpt)}.${confirmed}${closed}`.replace(/\.\./g, ".");
 }
 
 function buildDraft(args: {
@@ -374,9 +392,11 @@ function buildDraft(args: {
   reliedOn: ReliedOnItem[];
   matchedSection: "fixes" | "repeated" | "none";
   warning: string | null;
+  comments: TicketComment[] | undefined;
 }): string {
   const issueKeys = uniqueKeys(args.reliedOn);
   const fixUnconfirmed = args.reliedOn.length === 0 || args.reliedOn.every((item) => item.fixUnconfirmed);
+  const nextStep = args.comments ? latestNextStep(args.comments) : null;
   const lines = [
     `Retailer: ${args.retailer}`,
     `Product: ${args.product}`,
@@ -386,12 +406,17 @@ function buildDraft(args: {
     "Cited issues:",
     issueKeys.length > 0 ? issueKeys.join(", ") : "none",
     "",
+  ];
+  if (args.comments) {
+    lines.push("Ticket comments:", commentSection(args.comments), "");
+  }
+  lines.push(
     "Draft:",
-    customerDraft(args.symptom, fixUnconfirmed, args.reliedOn),
+    customerDraft(args.symptom, fixUnconfirmed, args.reliedOn, nextStep),
     "",
     "What to check first:",
-    checkFirst(args.reliedOn, args.warning),
-  ];
+    checkFirst(args.reliedOn, args.warning, nextStep),
+  );
   if (args.matchedSection === "repeated") {
     lines.push("These issue keys are examples from the page, not a remedy.");
   }
@@ -401,7 +426,11 @@ function buildDraft(args: {
   return lines.join("\n");
 }
 
-export function draftFromKnowledge(retailer: string, symptom: string): DraftReplyResult {
+export function draftFromKnowledge(
+  retailer: string,
+  symptom: string,
+  comments?: TicketComment[],
+): DraftReplyResult {
   const safeSymptom = redact(symptom);
   const safeRetailer = redact(retailer);
   let root: string;
@@ -460,6 +489,7 @@ export function draftFromKnowledge(retailer: string, symptom: string): DraftRepl
     reliedOn,
     matchedSection,
     warning,
+    comments,
   });
   return {
     retailer: page.title,
