@@ -49,3 +49,15 @@ No summary repeats more than once in this extract.
 - [SRV-111524](https://mishipay.atlassian.net/browse/SRV-111524) (21 Jun 2023, Dashboard, Done): Mishipay dsahboard access
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **15** closed BWG tickets. All **15** had at least one comment. On **4** tickets only the newest 10 comments were returned.
+
+- [SRV-476](https://mishipay.atlassian.net/browse/SRV-476): adding a card is working. The comment says Stripe itself had a problem, the title is fixed, and the title change will be in the next build. A later comment says adding a card was tried and works.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**4** closed tickets link to an OCR ticket and **0** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

@@ -41,6 +41,22 @@ These are resolution-field names, not a description of the fix.
 - Kiosk printer-failure alert SRV-122903 has only an acknowledgement. No fix is written.
 - Prod file-processing error repeats (example SRV-115239). No comment was stored on that example, so the fix is unconfirmed.
 
+## What the comments say
+
+Comment pass on 9 Dec 2026 (Asia/Calcutta). All **346** closed tickets were returned. **269** had at least one comment. **77** had none. On **3** tickets Jira returned only the newest 10 comments, and the older comments were not read.
+
+- **Prod file-processing errors.** 64 tickets. 62 have no comments. [SRV-115272](https://mishipay.atlassian.net/browse/SRV-115272) and [SRV-115273](https://mishipay.atlassian.net/browse/SRV-115273) each have one comment, and that comment is images only. No comment in this group states a cause or a fix.
+- **Kiosk printer-failure alerts.** The text comments are an acknowledgement that the ticket was received. No fix is written. Some tickets in the group, including [SRV-122907](https://mishipay.atlassian.net/browse/SRV-122907), have no comment.
+- **Reposted transactions.** [SRV-115672](https://mishipay.atlassian.net/browse/SRV-115672): the order was reposted as file `1931-003330-20240415172920.json`. The comment asks whether that is good. No confirmation is in the thread. [SRV-114933](https://mishipay.atlassian.net/browse/SRV-114933): the transactions were reposted and are in the processed folder. The summary on that ticket is a JSON parse error from a wrong subclass code.
+- **SFTP.** [SRV-114458](https://mishipay.atlassian.net/browse/SRV-114458): the comment says the SFTP service was restarted and should be working. [SRV-114588](https://mishipay.atlassian.net/browse/SRV-114588): a comment says the SFTP connection was restored, and the ticket was closed. A later comment on the same ticket asks again to check an SFTP connection error on transaction import. The thread has no reply after that.
+- **Posting loop.** [SRV-114395](https://mishipay.atlassian.net/browse/SRV-114395): the comment says posting to BO and Sim is working again. When the screen is switched back to STATUS it only shows that the loop restarted, and START LOOP has to be clicked again to post transactions.
+- **Stated as fixed, method not written.** [SRV-115224](https://mishipay.atlassian.net/browse/SRV-115224) (same item, different promotion on SCO and the regular POS). [SRV-117385](https://mishipay.atlassian.net/browse/SRV-117385) (wrong PLU and price). [SRV-117609](https://mishipay.atlassian.net/browse/SRV-117609) (mPOS price, fixed the same day). [SRV-117761](https://mishipay.atlassian.net/browse/SRV-117761) (mPOS payment). [SRV-119780](https://mishipay.atlassian.net/browse/SRV-119780) (“I have fixed the report”). [SRV-122662](https://mishipay.atlassian.net/browse/SRV-122662) (settlement dashboard has been fixed).
+- **Retailer IT.** [SRV-117852](https://mishipay.atlassian.net/browse/SRV-117852): the comment says the SCO payment issue was resolved by the retailer’s IT reps.
+- **Dashboard access.** [SRV-119887](https://mishipay.atlassian.net/browse/SRV-119887): access was updated for store 1559 and a user was created. The email address is not copied here.
+- **Promotion turned off.** [SRV-122602](https://mishipay.atlassian.net/browse/SRV-122602): the “Buy 2 Get 1 Free” promotion was disabled while the cause was investigated. The comment says the root cause was still being looked for.
+- **Amex discount.** [SRV-115430](https://mishipay.atlassian.net/browse/SRV-115430): the comment says code changes are needed to undo the Amex discount when the payment method changes from Amex to another method. It does not say those changes were made.
+- **Assumed close.** [SRV-123689](https://mishipay.atlassian.net/browse/SRV-123689): the comment says there was no reply, so the ticket is being closed on the assumption that the payment failure is fixed. That assumption is **unconfirmed**.
+
 ## Repeated issues
 
 1. **64 tickets.** DUBAI_DUTY_FREE | Error occurred while processing files on prod environment.. Examples: [SRV-115239](https://mishipay.atlassian.net/browse/SRV-115239), [SRV-115240](https://mishipay.atlassian.net/browse/SRV-115240), [SRV-115241](https://mishipay.atlassian.net/browse/SRV-115241), [SRV-115242](https://mishipay.atlassian.net/browse/SRV-115242) (+60 more).
@@ -71,3 +87,11 @@ These are resolution-field names, not a description of the fix.
 33 further repeated summaries are not listed.
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**47** closed tickets link to an OCR ticket and **10** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+[OCR-3825](https://mishipay.atlassian.net/browse/OCR-3825) ([SRV-122662](https://mishipay.atlassian.net/browse/SRV-122662)) says payment extra data was not updated, so the poslog was not shipped and the settlement dashboard was affected. The comment says the order was updated and the settlement report was fixed. It does not describe the update.
+
+The other linked OCR and DEP tickets do not state what changed, so those fixes are **unconfirmed**.

@@ -41,7 +41,17 @@ These are resolution-field names, not a description of the fix.
 
 - Missing sales: the poslog was reshipped and the store confirmed the sales were then in their system (SRV-124301).
 - Quick items: the store quick-item list was updated. One code was not in inventory until the item number was corrected (SRV-120697).
-- New store setup: the request was forwarded, and linked payment-setup issue DEP-8006 was closed. Other setup steps are not in the comments that were read (SRV-119944).
+- New store setup: the request was forwarded, and linked payment-setup issue DEP-8006 was closed. The comment thread also records the setup steps below (SRV-119944).
+
+## What the comments say
+
+Comment pass on 9 Dec 2026 (Asia/Calcutta). All **725** closed tickets were returned. **717** had at least one comment. **8** had none. On **102** tickets Jira returned only the newest 10 comments, and the older comments were not read.
+
+- **Poslog reship.** 26 tickets include a comment that the poslog was reshipped. On [SRV-124301](https://mishipay.atlassian.net/browse/SRV-124301) the store replied that the sales were then in their system. One other ticket in this set also says the sales are now in the retailer’s system. The other reship comments do not include that confirmation in the text that was read.
+- **Quick items.** [SRV-120697](https://mishipay.atlassian.net/browse/SRV-120697): the quick-item list for store 1635 was updated. Item `7CSHLBU` was not in inventory. The store said the item number was a typo and the correct number is `ZCSHLBU`. The list was then updated again. The phrase “updated the quick items” appears on 3 tickets in the comments that were read.
+- **New store 1527.** [SRV-119944](https://mishipay.atlassian.net/browse/SRV-119944) has 16 comments. The search returned the newest 10, which include the resolution. The comment says setup for store 1527 was completed and the logo was updated. The terminal number was changed from 70 to 72. The comment gives activation code `152772`. An AZA discount of 30% (ORCE `113287`) was added. The store said applying the discount asked for a membership ID. A later comment says the settings were updated. The store replied that everything was good.
+- **Store 1516 terminal.** [SRV-124710](https://mishipay.atlassian.net/browse/SRV-124710): the comment says the dashboard account and the Adyen terminal setup for store 1516 were done. The device was offline. The store brought it online. The app was pushed to the S1F2, with activation code `151670`. The store said testing went well. The dashboard username did not match the store email, and a comment says the username was updated. The email address is not copied here.
+- **Rounding.** [SRV-110656](https://mishipay.atlassian.net/browse/SRV-110656): a comment says the rounding issue is fixed, and asks whether two transactions should be reposted. The comments that were read do not say those two were reposted.
 
 ## Repeated issues
 
@@ -72,3 +82,18 @@ These are resolution-field names, not a description of the fix.
 50 further repeated summaries are not listed.
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**155** closed tickets link to an OCR ticket and **121** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+A linked comment states a fix on these tickets:
+
+- [OCR-4027](https://mishipay.atlassian.net/browse/OCR-4027) ([SRV-123912](https://mishipay.atlassian.net/browse/SRV-123912)) says the front end checked store flags on the parent store instead of the store where the user logged in. A later comment says the fix was deployed to production.
+- [OCR-4071](https://mishipay.atlassian.net/browse/OCR-4071) ([SRV-123792](https://mishipay.atlassian.net/browse/SRV-123792)) says the basket was fixed for both orders and the poslogs were reposted. It does not describe the basket change.
+- [OCR-2361](https://mishipay.atlassian.net/browse/OCR-2361) ([SRV-115177](https://mishipay.atlassian.net/browse/SRV-115177)) says the issue was fixed in Airflow and the files were reshipped.
+- [OCR-2518](https://mishipay.atlassian.net/browse/OCR-2518) ([SRV-116099](https://mishipay.atlassian.net/browse/SRV-116099)) says the change was deployed to production and communicated to the client. [OCR-1956](https://mishipay.atlassian.net/browse/OCR-1956) ([SRV-113465](https://mishipay.atlassian.net/browse/SRV-113465)) says the fix was deployed to production that morning, and asks whether the data still needs to be reposted or the client will correct it. [OCR-1494](https://mishipay.atlassian.net/browse/OCR-1494) ([SRV-111010](https://mishipay.atlassian.net/browse/SRV-111010)) says backend changes were deployed to production. None of these three describe the change.
+
+[DEP-8006](https://mishipay.atlassian.net/browse/DEP-8006) ([SRV-119944](https://mishipay.atlassian.net/browse/SRV-119944)) asks for a Verifone card terminal to be set up. The DEP comments do not say the setup was finished, so that setup is **unconfirmed**.
+
+The other linked OCR and DEP tickets do not state what changed, so those fixes are **unconfirmed**.

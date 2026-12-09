@@ -37,8 +37,23 @@ These are resolution-field names, not a description of the fix.
 
 ## Fixes written on the ticket
 
-- Self-checkout sales not in NAV: the dashboard total matched the card settlement. The comment says retailer IT still had to post it into NAV (SRV-118114). A related mismatch was only marked as being looked into (SRV-117947).
-- SQL transaction-log ticket SRV-121948 exists. The recorded action was that failed orders were reshipped. It is not an automation source.
+- Self-checkout sales not in NAV: the dashboard total matched the card settlement. The comment says retailer IT still had to post it into NAV (SRV-118114). A later comment on that ticket says the issue has been resolved and the ticket was closed. It does not say what NAV showed after that. A related mismatch was only marked as being looked into (SRV-117947).
+- SQL transaction-log ticket SRV-121948 exists. The comment says the failed orders were reshipped. It is not an automation source.
+
+## What the comments say
+
+Comment pass on 9 Dec 2026 (Asia/Calcutta). The query returned **587** closed tickets. The earlier extract listed 627. **562** of the 587 had at least one comment. **25** had none. On **24** tickets Jira returned only the newest 10 comments, and the older comments were not read.
+
+- **Sales not in NAV, or a settlement mismatch.** Comments on these tickets ask for the Z-report and the Network International (NI) sales report. On 17 tickets a comment says the posted total matches the card settlement or the Z-report. On 55 tickets a comment says an order, or the orders, were posted to the retailer system.
+  - [SRV-118114](https://mishipay.atlassian.net/browse/SRV-118114): the dashboard total of AED 1111.79 matched the card settlement. The comment says Grandiose IT still had to process it into NAV. A later comment closes the ticket as resolved and does not describe the NAV result.
+  - [SRV-118129](https://mishipay.atlassian.net/browse/SRV-118129): an order of AED 6.71 had not been posted. A later comment says the order has been posted.
+  - [SRV-117948](https://mishipay.atlassian.net/browse/SRV-117948): orders valued at AED 1846.87 were posted, and that total matches the card settlement.
+  - [SRV-118920](https://mishipay.atlassian.net/browse/SRV-118920): order 148348 was already posted. Posted sales for 14 April were AED 6,428.67, matching the Z-report.
+  - [SRV-119694](https://mishipay.atlassian.net/browse/SRV-119694): NAV sales matched the shared Z-report. Three NI transactions from the previous day explained the extra amount on the NI report.
+  - [SRV-122663](https://mishipay.atlassian.net/browse/SRV-122663): the comment says the transaction has already been shipped (transaction 135622) and asks the store to check that the POS log still has the payment details. It also says reconciliation tickets should come from the retailer IT desk.
+- **Decimal amounts.** [SRV-117073](https://mishipay.atlassian.net/browse/SRV-117073): a new build was deployed across six stores to fix decimal-amount discrepancies. The comment says that after the NI PED machines are replaced, the new build would be deployed to the remaining stores. A later comment says the new application was deployed and that the “phils” difference was not reported again.
+- **Double charge.** [SRV-119712](https://mishipay.atlassian.net/browse/SRV-119712): one order was charged twice. The comment says to check with the retailer’s team whether the shopper collected both orders and, if not, to initiate a refund. The comments that were read do not say the refund was done.
+- **No MishiPay action.** [SRV-116770](https://mishipay.atlassian.net/browse/SRV-116770): the comment says no action was needed from MishiPay. It was an internal retailer email.
 
 ## Repeated issues
 
@@ -69,3 +84,9 @@ These are resolution-field names, not a description of the fix.
 86 further repeated summaries are not listed.
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**107** closed tickets link to an OCR ticket and **2** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

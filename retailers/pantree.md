@@ -38,3 +38,16 @@ No comment or root-cause text was retrieved beyond the resolution field. The ope
    Root cause field on one ticket in the group: stripe device connectivity issue. the device has been replaced.
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **33** closed Pantree tickets. All **33** had at least one comment. On **3** tickets only the newest 10 comments were returned.
+
+- [SRV-111623](https://mishipay.atlassian.net/browse/SRV-111623): the new store has been created and is live.
+- [SRV-110868](https://mishipay.atlassian.net/browse/SRV-110868): the comment says both issues are resolved, and a later comment from the store confirms that. The comments do not describe the change.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**12** closed tickets link to an OCR ticket and **3** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

@@ -32,3 +32,9 @@ No summary repeats more than once in this extract.
 - [SRV-116759](https://mishipay.atlassian.net/browse/SRV-116759) (23 Aug 2024, Dashboard, Done): MishiPay Dashboard - Complete Sign Up
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **3** closed SSP tickets. All **3** had at least one comment.
+
+- [SRV-115661](https://mishipay.atlassian.net/browse/SRV-115661): the ticket was closed because there was no reply, on the assumption that the issue is resolved. That assumption is **unconfirmed**.
