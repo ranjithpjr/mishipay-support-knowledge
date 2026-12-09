@@ -12,6 +12,9 @@ export type WatchedTicket = {
   retailer: string;
   symptom: string;
   createdMs: number;
+  updatedMs: number;
+  assignee: string | null;
+  assigneeEmail: string | null;
 };
 
 export type WatchState = {
@@ -57,6 +60,13 @@ export function jqlSince(highWaterMs: number, nowMs: number): string {
   const span = Math.min(Math.max(nowMs - highWaterMs + overlapMs, 5 * 60 * 1000), 7 * 24 * 60 * 60 * 1000);
   const minutes = Math.max(1, Math.ceil(span / 60_000));
   return `project = SRV AND created >= -${minutes}m ORDER BY created ASC`;
+}
+
+export function jqlUpdatedSince(highWaterMs: number, nowMs: number): string {
+  const overlapMs = 2 * 60 * 1000;
+  const span = Math.min(Math.max(nowMs - highWaterMs + overlapMs, 5 * 60 * 1000), 7 * 24 * 60 * 60 * 1000);
+  const minutes = Math.max(1, Math.ceil(span / 60_000));
+  return `project = SRV AND updated >= -${minutes}m ORDER BY updated ASC`;
 }
 
 function createdMs(value: unknown): number | null {
@@ -113,7 +123,18 @@ export function parseSrvSearch(payload: unknown): WatchedTicket[] {
     const summary = typeof fields.summary === "string" ? fields.summary : "";
     const symptom = redact(summary).slice(0, 500) || "No summary was set";
     const retailer = redact(retailerName ?? "Unknown organization").slice(0, 120) || "Unknown organization";
-    tickets.push({ key, retailer, symptom, createdMs: created });
+    const assigneeRecord = asRecord(fields.assignee);
+    const assigneeName = typeof assigneeRecord?.displayName === "string" ? redact(assigneeRecord.displayName) : "";
+    const assigneeEmail = typeof assigneeRecord?.emailAddress === "string" ? assigneeRecord.emailAddress.trim().toLowerCase() : "";
+    tickets.push({
+      key,
+      retailer,
+      symptom,
+      createdMs: created,
+      updatedMs: createdMs(fields.updated) ?? created,
+      assignee: assigneeName && !assigneeName.includes("[redacted]") ? assigneeName.slice(0, 120) : null,
+      assigneeEmail: assigneeEmail.includes("@") ? assigneeEmail : null,
+    });
   }
   tickets.sort((left, right) => left.createdMs - right.createdMs || left.key.localeCompare(right.key));
   return tickets;

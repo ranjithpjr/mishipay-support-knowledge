@@ -1,7 +1,9 @@
 export type TicketComment = {
+  id: string;
   author: string;
   body: string;
   internal: boolean;
+  createdMs: number | null;
 };
 
 export type CommentNextStep = {
@@ -54,6 +56,24 @@ function authorName(comment: Record<string, unknown>): string {
   return safe && !safe.includes("[redacted]") ? safe : "A commenter";
 }
 
+function commentCreatedMs(value: unknown): number | null {
+  if (typeof value !== "string") return null;
+  const parsed = Date.parse(value.trim().replace(/([+-]\d{2})(\d{2})$/, "$1:$2"));
+  return Number.isFinite(parsed) ? parsed : null;
+}
+
+function commentId(comment: Record<string, unknown>, author: string, body: string, createdMs: number | null): string {
+  if (typeof comment.id === "string" && comment.id.trim()) return comment.id.trim();
+  if (typeof comment.id === "number" && Number.isFinite(comment.id)) return String(comment.id);
+  let hash = 2166136261;
+  const text = `${createdMs ?? ""}|${author}|${body}`;
+  for (let index = 0; index < text.length; index += 1) {
+    hash ^= text.charCodeAt(index);
+    hash = Math.imul(hash, 16777619);
+  }
+  return `h:${(hash >>> 0).toString(16)}`;
+}
+
 export function parseTicketComments(payload: unknown): TicketComment[] {
   const comments: TicketComment[] = [];
   for (const item of commentList(payload)) {
@@ -63,7 +83,15 @@ export function parseTicketComments(payload: unknown): TicketComment[] {
     if (!body || body === "[redacted]") continue;
     const visibility = comment.visibility;
     const internal = comment.jsdPublic === false || (visibility !== undefined && visibility !== null);
-    comments.push({ author: authorName(comment), body, internal });
+    const author = authorName(comment);
+    const createdMs = commentCreatedMs(comment.created);
+    comments.push({
+      id: commentId(comment, author, body, createdMs),
+      author,
+      body,
+      internal,
+      createdMs,
+    });
   }
   return comments;
 }

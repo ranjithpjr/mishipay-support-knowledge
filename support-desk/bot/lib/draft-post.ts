@@ -61,6 +61,28 @@ function claimKey(ticketKey: string): string {
   return `support-draft:${ticketKey}`;
 }
 
+function postedRecord(value: unknown): { postedAt: string | null } | null {
+  if (!value || typeof value !== "object" || Array.isArray(value)) return null;
+  const record = value as Record<string, unknown>;
+  if (record.status !== "posted") return null;
+  return { postedAt: typeof record.postedAt === "string" ? record.postedAt : null };
+}
+
+export async function draftWasPosted(kv: HostKvApi, ticketKey: string): Promise<boolean> {
+  const key = normalizeTicketKey(ticketKey);
+  if (!key) return false;
+  return postedRecord(await kv.get(claimKey(key))) !== null;
+}
+
+export async function draftPostedAt(kv: HostKvApi, ticketKey: string): Promise<number | null> {
+  const key = normalizeTicketKey(ticketKey);
+  if (!key) return null;
+  const posted = postedRecord(await kv.get(claimKey(key)));
+  if (!posted?.postedAt) return null;
+  const parsed = Date.parse(posted.postedAt);
+  return Number.isFinite(parsed) ? parsed : null;
+}
+
 function fromDraft(draft: DraftReplyResult, extra: Partial<DraftPostResult>): DraftPostResult {
   return {
     ticketKey: extra.ticketKey ?? null,
@@ -163,6 +185,7 @@ export async function publishDraft(args: {
       status: "posted",
       channel: posted.channel ?? channel,
       ts: posted.ts ?? "",
+      postedAt: new Date().toISOString(),
     });
     return fromDraft(draft, {
       ticketKey,

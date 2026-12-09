@@ -504,3 +504,10 @@ export function draftFromKnowledge(
     reliedOn,
   };
 }
+
+export function pageCheck(retailer: string, symptom: string): string {
+  const draft = draftFromKnowledge(retailer, symptom);
+  const marker = "What to check first:\n";
+  const index = draft.draftReply.indexOf(marker);
+  return index >= 0 ? draft.draftReply.slice(index + marker.length).trim() : draft.draftReply;
+}
