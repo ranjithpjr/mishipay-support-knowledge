@@ -1,0 +1,35 @@
+# Desigual
+
+Jira organization: `Desigual`. Project SRV, status category Done.
+
+Closed tickets in this extract: **3**. Created from 27 Apr 2021 to 01 Sep 2021 (Asia/Calcutta).
+
+## Products and categories
+
+Issue Category as stored. `not set` means the field was empty.
+
+- not set: 2
+- Scan/Basket: 1
+
+## What Jira recorded as the resolution
+
+These are resolution-field names, not a description of the fix.
+
+- Done: 2
+- Defect: 1
+
+## Fixes written on the ticket
+
+No comment or root-cause text was retrieved beyond the resolution field. The operational fix is **unconfirmed**.
+
+## Repeated issues
+
+No summary repeats more than once in this extract.
+
+## All tickets
+
+- [SRV-695](https://mishipay.atlassian.net/browse/SRV-695) (27 Apr 2021, category not set, Done): Dashboard validation feature not working
+- [SRV-731](https://mishipay.atlassian.net/browse/SRV-731) (17 May 2021, category not set, Done): summary withheld
+- [SRV-862](https://mishipay.atlassian.net/browse/SRV-862) (01 Sep 2021, Scan/Basket, Defect): Old basket not removable
+
+Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.

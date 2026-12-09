@@ -1,0 +1,51 @@
+# Virgin
+
+Jira organization: `Virgin`. Project SRV, status category Done.
+
+Closed tickets in this extract: **85**. Created from 15 Jun 2022 to 09 Jul 2024 (Asia/Calcutta).
+
+## Products and categories
+
+Issue Category as stored. `not set` means the field was empty.
+
+- Others: 45
+- Scan/Basket: 16
+- Payments: 13
+- Dashboard: 6
+- Login/Sign up: 4
+- Promotions/Offers: 1
+
+## What Jira recorded as the resolution
+
+These are resolution-field names, not a description of the fix.
+
+- Done: 61
+- Duplicate: 8
+- Not an issue: 5
+- Canceled: 3
+- User Awareness Issue: 3
+- Technical resolution: 2
+- Deprioritised: 2
+- Insufficient information: 1
+
+## Fixes written on the ticket
+
+No comment or root-cause text was retrieved beyond the resolution field. The operational fix is **unconfirmed**.
+
+## Repeated issues
+
+1. **4 tickets.** Qty not reflecting on D365. Examples: [SRV-110830](https://mishipay.atlassian.net/browse/SRV-110830), [SRV-110835](https://mishipay.atlassian.net/browse/SRV-110835), [SRV-110836](https://mishipay.atlassian.net/browse/SRV-110836), [SRV-110846](https://mishipay.atlassian.net/browse/SRV-110846).
+
+2. **3 tickets.** MISHIPAY MISSING TRANSACTIONS IN D365-DEC2022. Examples: [SRV-110849](https://mishipay.atlassian.net/browse/SRV-110849), [SRV-110850](https://mishipay.atlassian.net/browse/SRV-110850), [SRV-110960](https://mishipay.atlassian.net/browse/SRV-110960).
+
+3. **3 tickets.** Wrong Price scanning on MishiPay. Examples: [SRV-111216](https://mishipay.atlassian.net/browse/SRV-111216), [SRV-111218](https://mishipay.atlassian.net/browse/SRV-111218), [SRV-111219](https://mishipay.atlassian.net/browse/SRV-111219).
+
+4. **2 tickets.** Mishipay sales Qty not reflecting on D365 - #49902. Examples: [SRV-110875](https://mishipay.atlassian.net/browse/SRV-110875), [SRV-110878](https://mishipay.atlassian.net/browse/SRV-110878).
+
+5. **2 tickets.** MishiPay Credentials. Examples: [SRV-111161](https://mishipay.atlassian.net/browse/SRV-111161), [SRV-111164](https://mishipay.atlassian.net/browse/SRV-111164).
+
+6. **2 tickets.** Mishipay POS Log. Examples: [SRV-111195](https://mishipay.atlassian.net/browse/SRV-111195), [SRV-111270](https://mishipay.atlassian.net/browse/SRV-111270).
+
+7. **2 tickets.** Poslog file for Virgin Store 416. Examples: [SRV-110593](https://mishipay.atlassian.net/browse/SRV-110593), [SRV-110632](https://mishipay.atlassian.net/browse/SRV-110632).
+
+Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.

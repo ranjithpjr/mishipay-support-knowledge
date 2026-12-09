@@ -1,0 +1,74 @@
+# eventnetwork.com
+
+Jira organization: `eventnetwork.com`. Project SRV, status category Done.
+
+Closed tickets in this extract: **725**. Created from 08 Nov 2022 to 08 Dec 2026 (Asia/Calcutta).
+
+## Products and categories
+
+Issue Category as stored. `not set` means the field was empty.
+
+- Others: 200
+- Kiosk: 163
+- mPos: 128
+- POS Log: 43
+- Promotions/Offers: 40
+- Cash Desk: 40
+- Dashboard: 38
+- Payments: 30
+- Login/Sign up: 21
+- Scan/Basket: 12
+- Scan & Go: 7
+- Infrastructure: 2
+- Loyalty: 1
+
+## What Jira recorded as the resolution
+
+These are resolution-field names, not a description of the fix.
+
+- Done: 679
+- Technical resolution: 31
+- Duplicate: 6
+- Defect: 2
+- Not an issue: 2
+- Deprioritised: 1
+- Known Error: 1
+- Resolved by workaround: 1
+- Canceled: 1
+- User Awareness Issue: 1
+
+## Fixes written on the ticket
+
+- Missing sales: the poslog was reshipped and the store confirmed the sales were then in their system (SRV-124301).
+- Quick items: the store quick-item list was updated. One code was not in inventory until the item number was corrected (SRV-120697).
+- New store setup: the request was forwarded, and linked payment-setup issue DEP-8006 was closed. Other setup steps are not in the comments that were read (SRV-119944).
+
+## Repeated issues
+
+1. **37 tickets.** 1671 - Terminal 71. Examples: [SRV-120275](https://mishipay.atlassian.net/browse/SRV-120275), [SRV-120307](https://mishipay.atlassian.net/browse/SRV-120307), [SRV-120326](https://mishipay.atlassian.net/browse/SRV-120326), [SRV-120708](https://mishipay.atlassian.net/browse/SRV-120708) (+33 more).
+
+2. **35 tickets.** 1635 - Quick items. Examples: [SRV-120697](https://mishipay.atlassian.net/browse/SRV-120697), [SRV-120698](https://mishipay.atlassian.net/browse/SRV-120698), [SRV-120709](https://mishipay.atlassian.net/browse/SRV-120709), [SRV-120719](https://mishipay.atlassian.net/browse/SRV-120719) (+31 more).
+
+3. **22 tickets.** 1527 - New Store setup. Examples: [SRV-119944](https://mishipay.atlassian.net/browse/SRV-119944), [SRV-122842](https://mishipay.atlassian.net/browse/SRV-122842), [SRV-122113](https://mishipay.atlassian.net/browse/SRV-122113), [SRV-122146](https://mishipay.atlassian.net/browse/SRV-122146) (+18 more).
+
+4. **12 tickets.** 1516 - MPOS terminal 70. Examples: [SRV-124710](https://mishipay.atlassian.net/browse/SRV-124710), [SRV-124635](https://mishipay.atlassian.net/browse/SRV-124635), [SRV-124485](https://mishipay.atlassian.net/browse/SRV-124485), [SRV-124469](https://mishipay.atlassian.net/browse/SRV-124469) (+8 more).
+
+5. **11 tickets.** 1674 - Quick item. Examples: [SRV-124753](https://mishipay.atlassian.net/browse/SRV-124753), [SRV-124663](https://mishipay.atlassian.net/browse/SRV-124663), [SRV-124470](https://mishipay.atlassian.net/browse/SRV-124470), [SRV-122829](https://mishipay.atlassian.net/browse/SRV-122829) (+7 more).
+
+6. **9 tickets.** 1559 - MPOS 70. Examples: [SRV-124568](https://mishipay.atlassian.net/browse/SRV-124568), [SRV-124510](https://mishipay.atlassian.net/browse/SRV-124510), [SRV-124509](https://mishipay.atlassian.net/browse/SRV-124509), [SRV-124319](https://mishipay.atlassian.net/browse/SRV-124319) (+5 more).
+
+7. **9 tickets.** Store 5163 - Missing Sales 11.09.26. Examples: [SRV-124301](https://mishipay.atlassian.net/browse/SRV-124301), [SRV-122766](https://mishipay.atlassian.net/browse/SRV-122766), [SRV-123089](https://mishipay.atlassian.net/browse/SRV-123089), [SRV-123719](https://mishipay.atlassian.net/browse/SRV-123719) (+5 more).
+
+8. **8 tickets.** Store 5064 - Missing Sale 11.23.26. Examples: [SRV-124515](https://mishipay.atlassian.net/browse/SRV-124515), [SRV-124377](https://mishipay.atlassian.net/browse/SRV-124377), [SRV-124288](https://mishipay.atlassian.net/browse/SRV-124288), [SRV-122906](https://mishipay.atlassian.net/browse/SRV-122906) (+4 more).
+
+9. **6 tickets.** Store 5151 - $16.50 Recon Item 11.23.26. Examples: [SRV-124514](https://mishipay.atlassian.net/browse/SRV-124514), [SRV-124508](https://mishipay.atlassian.net/browse/SRV-124508), [SRV-124396](https://mishipay.atlassian.net/browse/SRV-124396), [SRV-124287](https://mishipay.atlassian.net/browse/SRV-124287) (+2 more).
+
+10. **6 tickets.** 1674 - Terminal 71 & 72. Examples: [SRV-122282](https://mishipay.atlassian.net/browse/SRV-122282), [SRV-122429](https://mishipay.atlassian.net/browse/SRV-122429), [SRV-123228](https://mishipay.atlassian.net/browse/SRV-123228), [SRV-123341](https://mishipay.atlassian.net/browse/SRV-123341) (+2 more).
+
+11. **5 tickets.** Dashboard accounts. Examples: [SRV-119405](https://mishipay.atlassian.net/browse/SRV-119405), [SRV-119508](https://mishipay.atlassian.net/browse/SRV-119508), [SRV-118945](https://mishipay.atlassian.net/browse/SRV-118945), [SRV-123572](https://mishipay.atlassian.net/browse/SRV-123572) (+1 more).
+
+12. **5 tickets.** summary withheld (personal data risk). Examples: [SRV-123756](https://mishipay.atlassian.net/browse/SRV-123756), [SRV-123775](https://mishipay.atlassian.net/browse/SRV-123775), [SRV-123928](https://mishipay.atlassian.net/browse/SRV-123928), [SRV-123943](https://mishipay.atlassian.net/browse/SRV-123943) (+1 more).
+
+50 further repeated summaries are not listed.
+
+Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
