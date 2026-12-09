@@ -67,3 +67,9 @@ Comments were read on all **98** closed Paradies tickets. Every one of them had 
 - **Dashboard access.** [SRV-110854](https://mishipay.atlassian.net/browse/SRV-110854): a user was added to the dashboard with access to all Paradies stores, and a welcome email was sent. The account name is not copied here.
 - **Basket page freeze.** [SRV-904](https://mishipay.atlassian.net/browse/SRV-904): the freeze was reproduced with battery-saver mode on. The comment says an OCR is tracking it, and this SRV ticket was closed for that reason. The OCR outcome is not in the comments.
 - **Mix-and-match promotion.** [SRV-1469](https://mishipay.atlassian.net/browse/SRV-1469): the mix-and-match id for the item was not stored, so the promotion did not apply on scan. The comment says running the promotion manually added it to the database, and that solved it. An earlier comment also says the inventory properties had no category id for the barcode, which is why the promotion did not apply.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**34** closed tickets link to an OCR ticket and **0** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

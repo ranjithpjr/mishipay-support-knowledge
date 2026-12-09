@@ -87,3 +87,11 @@ Comment pass on 9 Dec 2026 (Asia/Calcutta). All **346** closed tickets were retu
 33 further repeated summaries are not listed.
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**47** closed tickets link to an OCR ticket and **10** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+[OCR-3825](https://mishipay.atlassian.net/browse/OCR-3825) ([SRV-122662](https://mishipay.atlassian.net/browse/SRV-122662)) says payment extra data was not updated, so the poslog was not shipped and the settlement dashboard was affected. The comment says the order was updated and the settlement report was fixed. It does not describe the update.
+
+The other linked OCR and DEP tickets do not state what changed, so those fixes are **unconfirmed**.

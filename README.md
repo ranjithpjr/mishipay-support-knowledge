@@ -190,6 +190,86 @@ Counts are closed tickets read for that organization, except Flying Tiger, which
 
 Names are the organization strings in Jira, including `Loves`, `eventnetwork.com`, and `Flying tiger Azdea`.
 
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+Closed SRV tickets were checked for issue links on 9 Dec 2026 (Asia/Calcutta). Nothing was created or edited in Jira. **3,445** closed tickets have at least one link. **2,044** of them link to an OCR ticket (**1,981** unique OCR tickets, all read). **324** link to a DEP ticket (**456** unique DEP tickets, all read). [SRV-121647](https://mishipay.atlassian.net/browse/SRV-121647) is filed under both MishiPay and seventh heaven, so it is in both rows below and the OCR column sums to 2,045.
+
+Of the 1,981 OCR tickets, 1,774 were Closed, 137 were Cancelled, and 70 were still open (To Do, Backlog, Ready to Deploy, In Progress, Review, or In Test). **180** had no comments. On **148**, only the newest 10 comments were returned.
+
+Of the 456 DEP tickets, 398 were Closed, 2 were Cancelled, and 56 were not closed (including 2 in a status named Deployed). **43** had no comments. On **17**, only the newest 10 comments were returned. A status of Closed or Deployed is not a fix. A resolution is recorded only where a comment states one.
+
+What those comments state:
+
+- Flying Tiger: 21 OCR tickets say the issue is fixed with cash-desk build Cashdesk_V02.00.27, linked from 25 SRV tickets. The comment does not describe the change in that build. Other Flying Tiger comments say a new app was deployed, overwritten receipt prices were corrected and deployed, items were re-uploaded with a fixed inventory script, poslog dates were regenerated, settlements through the 20th were fixed, and a full-screen receipt image was deployed to production. See [flying-tiger.md](retailers/flying-tiger.md).
+- Event Network: the front end was checking flags on the parent store, a basket was fixed and poslogs were reposted, files were reshipped from Airflow, and several comments say a change was deployed to production without describing it. [DEP-8006](https://mishipay.atlassian.net/browse/DEP-8006) asks for a card-terminal setup and does not say the setup finished. See [event-network.md](retailers/event-network.md).
+- MishiPay: one comment says Checkout.com was not sending `card_type` and that this was fixed and deployed. Other comments say a change was deployed to production and do not describe it. See [mishipay.md](retailers/mishipay.md).
+- MUJI: inventory was moved back to the new services. A discount-priority code change was still waiting on a production deploy. See [muji.md](retailers/muji.md).
+- Stellar: extra tabs in `scanCodes.txt` for 11 and 12 March made the file read incorrectly, and inverted commas also needed to be removed. The comment says those two fixes were deployed to production and were working. See [stellar.md](retailers/stellar.md).
+- Flying tiger Azdea: an unhandled receipt-printing error was fixed in kiosk build Kiosk V_01.01.19. See [flying-tiger-azdea.md](retailers/flying-tiger-azdea.md).
+- Virgin, Walmart, and Dubai Duty Free each have one linked comment that states a production deploy or a settlement-report correction, without describing the change.
+
+Every other linked OCR or DEP ticket does not state what changed, so that fix is **unconfirmed**.
+
+Not read:
+
+- Links to other projects on this closed set: 1,050 SRV tickets link to another SRV, 117 link to PA, 80 to GPP, 23 to ENC, 9 to LRB, 5 to PAY, and 4 to FTC. Those linked tickets were not read.
+- Comments older than the newest 10 on 148 OCR tickets and 17 DEP tickets.
+- 13 closed tickets matched the link query but the bulk export did not include a linked issue key. 12 of them link to a Confluence page. Those pages were not read. [SRV-52](https://mishipay.atlassian.net/browse/SRV-52) returned neither an issue link nor a web link.
+- The Jira resolution field was not in the search payload, so resolution names were not read.
+
+| Organization | SRVs with an OCR link | SRVs with a DEP link |
+| --- | ---: | ---: |
+| Flying Tiger | 1,009 | 35 |
+| eventnetwork.com | 155 | 121 |
+| MishiPay | 245 | 11 |
+| Grandiose | 107 | 2 |
+| MUJI | 86 | 4 |
+| DubaiDutyFree | 47 | 10 |
+| My Saloon | 7 | 45 |
+| Stellar | 45 | 2 |
+| Virgin | 39 | 0 |
+| Paradies | 34 | 0 |
+| Flying tiger Azdea | 32 | 2 |
+| Walmart | 15 | 15 |
+| Carters | 6 | 23 |
+| Eighteen degrees | 19 | 8 |
+| Hudson | 13 | 12 |
+| MLSE | 20 | 4 |
+| Loves | 20 | 2 |
+| Nude Foods Market | 19 | 1 |
+| Imtiaz Al Arabia Co | 11 | 7 |
+| Pantree | 12 | 3 |
+| seventh heaven | 8 | 5 |
+| KikoMilano | 11 | 2 |
+| Eroski | 12 | 0 |
+| Avolta HMS host | 2 | 4 |
+| Evokes Cuisine | 6 | 0 |
+| Emma's Garden | 6 | 0 |
+| IKEA | 5 | 1 |
+| NaturesLab | 2 | 3 |
+| Goloso | 4 | 0 |
+| Bernardi | 4 | 0 |
+| Vengo | 2 | 2 |
+| SPAR | 4 | 0 |
+| BWG | 4 | 0 |
+| Blooming wear | 3 | 0 |
+| Gillans | 3 | 0 |
+| WH Smith | 3 | 0 |
+| Decathlon | 3 | 0 |
+| Emma Sleep | 3 | 0 |
+| (empty) | 3 | 0 |
+| Lagardere | 2 | 0 |
+| Dar Al-Amirat | 2 | 0 |
+| Badiani | 2 | 0 |
+| Reitan - 7-Eleven | 2 | 0 |
+| Dufry | 2 | 0 |
+| STO | 1 | 0 |
+| Desigual | 1 | 0 |
+| PrintPlus | 1 | 0 |
+| Fast Eddy's | 1 | 0 |
+| Flash Facial | 1 | 0 |
+| Dimona | 1 | 0 |
+
 ## Unconfirmed
 
 - Current closed tickets for every organization in the table below, and all 262 tickets with `Organizations = EMPTY`, have had their comments read. The 7 tickets on the unassigned page are not in that 262, and their comments were read as well.

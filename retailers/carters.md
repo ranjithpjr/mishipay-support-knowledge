@@ -48,3 +48,9 @@ Anything not tied to a comment, root-cause field, or resolution name above is **
 The live query returned **50** closed Carters tickets. **45** had at least one comment and **5** had none. On **4** tickets only the newest 10 comments were returned.
 
 - [SRV-111552](https://mishipay.atlassian.net/browse/SRV-111552): the users have access to the live Alpharetta store. The comment says they did not receive the welcome email that lets them create the login. Account names are not copied here.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**6** closed tickets link to an OCR ticket and **23** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

@@ -63,3 +63,9 @@ The live query returned **77** closed Hudson tickets. **75** had at least one co
 - [SRV-120711](https://mishipay.atlassian.net/browse/SRV-120711): users were created for a store and an mPOS login QR code was attached. The QR code and the user names are not copied here.
 - [SRV-122715](https://mishipay.atlassian.net/browse/SRV-122715): two barcodes for one item were in the inventory. A clean import was run for all stores, and the comment says the item updated. A later comment says the issue is resolved and asks the store to verify.
 - Other closes say the issue is resolved and do not describe the change ([SRV-122148](https://mishipay.atlassian.net/browse/SRV-122148)).
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**13** closed tickets link to an OCR ticket and **12** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

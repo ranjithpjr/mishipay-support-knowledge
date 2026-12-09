@@ -53,3 +53,11 @@ The live query returned **82** closed Walmart tickets. **68** had at least one c
 - [SRV-119096](https://mishipay.atlassian.net/browse/SRV-119096): a code change was made, and the Walmart inventory-import jobs on production are running. The comment also mentions an age-related update. It does not give the age rule.
 - On several tickets the closing comment says the issue is resolved and does not describe the change ([SRV-121949](https://mishipay.atlassian.net/browse/SRV-121949)).
 - [SRV-121792](https://mishipay.atlassian.net/browse/SRV-121792): the comment says the west-coast mail-room issue is resolved and the ticket is being closed. It does not describe the change.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**15** closed tickets link to an OCR ticket and **15** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+[OCR-3734](https://mishipay.atlassian.net/browse/OCR-3734) ([SRV-122032](https://mishipay.atlassian.net/browse/SRV-122032)) says the change was deployed to production and does not describe it.
+
+The other linked OCR and DEP tickets do not state what changed, so those fixes are **unconfirmed**.

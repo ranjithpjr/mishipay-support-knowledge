@@ -45,3 +45,9 @@ Anything not tied to a comment, root-cause field, or resolution name above is **
 The live query returned **7** closed Flash Facial tickets. **6** had at least one comment and **1** had none.
 
 - [SRV-122614](https://mishipay.atlassian.net/browse/SRV-122614): the report had a limit on how long a date range could be. The comment says that limit was changed and the report issue is fixed.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**1** closed tickets link to an OCR ticket and **0** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

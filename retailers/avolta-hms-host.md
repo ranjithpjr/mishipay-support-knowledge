@@ -47,3 +47,9 @@ The live query returned **46** closed Avolta HMS host tickets. **44** had at lea
 
 - [SRV-122779](https://mishipay.atlassian.net/browse/SRV-122779): the PEDs were fixed the same day. The comment says the cause was an Aurus SDK upgrade.
 - [SRV-122840](https://mishipay.atlassian.net/browse/SRV-122840): a barcode did not match because of a leading zero. The comment says the fix has to be made on the MishiPay side. It does not say that fix was deployed.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**2** closed tickets link to an OCR ticket and **4** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

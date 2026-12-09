@@ -54,3 +54,9 @@ The live query returned **13** closed Emma's Garden tickets. All **13** had at l
 
 - [SRV-111825](https://mishipay.atlassian.net/browse/SRV-111825): the product barcode in the file was priced at zero, so it was not imported.
 - [SRV-111003](https://mishipay.atlassian.net/browse/SRV-111003): the comment says the issue was fixed and the missing days’ files were shared. It does not describe the change.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**6** closed tickets link to an OCR ticket and **0** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

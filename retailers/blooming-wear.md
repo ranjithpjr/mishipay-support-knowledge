@@ -44,3 +44,9 @@ Anything not tied to a comment, root-cause field, or resolution name above is **
 The live query returned **7** closed Blooming wear tickets. All **7** had at least one comment. On **2** tickets only the newest 10 comments were returned.
 
 - [SRV-111892](https://mishipay.atlassian.net/browse/SRV-111892): the comment says it was a configuration issue, resolved the same day, and the transactions were posted. It does not describe the configuration change.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**3** closed tickets link to an OCR ticket and **0** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

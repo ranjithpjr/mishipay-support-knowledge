@@ -42,3 +42,9 @@ The live query returned **39** closed Vengo tickets. All **39** had at least one
 - [SRV-121661](https://mishipay.atlassian.net/browse/SRV-121661): the Google Pay issue was fixed and the Android app is live.
 - [SRV-121739](https://mishipay.atlassian.net/browse/SRV-121739): the welcome-email flow has been disabled.
 - Other closes say the issue is resolved and do not describe the change ([SRV-121737](https://mishipay.atlassian.net/browse/SRV-121737)).
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**2** closed tickets link to an OCR ticket and **2** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

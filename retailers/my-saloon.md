@@ -61,3 +61,9 @@ Most of these tickets are new-account and new-location requests. Where a comment
 - [SRV-117285](https://mishipay.atlassian.net/browse/SRV-117285): QR codes were created for stores MSS1054 and MSS1055, and the comment says the stores were created and the QR code was shared.
 - [SRV-115538](https://mishipay.atlassian.net/browse/SRV-115538): access to the new stores was updated. The comment says to click “refresh store listing” so the stores appear.
 - [SRV-113670](https://mishipay.atlassian.net/browse/SRV-113670): the comment says the store will be created and the QR code sent, and a later comment attaches the store QR codes.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**7** closed tickets link to an OCR ticket and **45** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

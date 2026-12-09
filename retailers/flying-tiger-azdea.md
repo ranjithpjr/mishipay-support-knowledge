@@ -72,3 +72,11 @@ Comments were read on all **151** closed Flying tiger Azdea tickets. **131** had
 - **Dashboard password.** [SRV-113937](https://mishipay.atlassian.net/browse/SRV-113937): a dashboard password-reset link was sent. The user said the link was expired or invalid, and another link was sent. The comments do not say the login then worked.
 - **Price file.** [SRV-123422](https://mishipay.atlassian.net/browse/SRV-123422): the comment says the import DAG will be run once the file is updated. It does not say the DAG was run.
 - **Missing sales.** [SRV-120632](https://mishipay.atlassian.net/browse/SRV-120632): the only comment says the issue is being looked into. No resolution is stated.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**32** closed tickets link to an OCR ticket and **2** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+[OCR-1892](https://mishipay.atlassian.net/browse/OCR-1892) ([SRV-112936](https://mishipay.atlassian.net/browse/SRV-112936)) says an unhandled error in the receipt printing flow crashed the session, and that this was fixed in kiosk build Kiosk V_01.01.19.
+
+The other linked OCR and DEP tickets do not state what changed, so those fixes are **unconfirmed**.

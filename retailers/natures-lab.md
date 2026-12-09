@@ -66,3 +66,9 @@ The live query returned **25** closed NaturesLab tickets. **22** had at least on
 
 - [SRV-121932](https://mishipay.atlassian.net/browse/SRV-121932): the comment says the item was corrected and should work. It does not describe the correction.
 - [SRV-121695](https://mishipay.atlassian.net/browse/SRV-121695): a comment says the ticket was marked done without saying what was done. Names and staff QR codes on other tickets are not copied here.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**2** closed tickets link to an OCR ticket and **3** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

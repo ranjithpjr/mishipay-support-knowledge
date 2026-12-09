@@ -54,3 +54,9 @@ The live query returned **13** closed Bernardi tickets. All **13** had at least 
 
 - [SRV-123108](https://mishipay.atlassian.net/browse/SRV-123108): the comment says this has been fixed and deployed to production. It does not describe the change.
 - [SRV-123168](https://mishipay.atlassian.net/browse/SRV-123168): the transaction-sending code had been deployed on more than one instance so it would run faster, and that caused the issue. The same code was then deployed on all instances so it should not happen again.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**4** closed tickets link to an OCR ticket and **0** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

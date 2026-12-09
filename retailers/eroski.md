@@ -47,3 +47,9 @@ The live query returned **58** closed Eroski tickets. **57** had at least one co
 - [SRV-216](https://mishipay.atlassian.net/browse/SRV-216): prices in the files from Eroski were imported. The struck-through price on the yellow percent-off labels was not in those files. By the time the store was checked, the promotion had expired and the labels were gone.
 - [SRV-217](https://mishipay.atlassian.net/browse/SRV-217): the comment says the change has been deployed on production and is working.
 - On 2 tickets the closing comment says the issue has been resolved and does not describe the change ([SRV-841](https://mishipay.atlassian.net/browse/SRV-841)).
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**12** closed tickets link to an OCR ticket and **0** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

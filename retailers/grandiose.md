@@ -84,3 +84,9 @@ Comment pass on 9 Dec 2026 (Asia/Calcutta). The query returned **587** closed ti
 86 further repeated summaries are not listed.
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**107** closed tickets link to an OCR ticket and **2** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

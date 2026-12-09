@@ -45,3 +45,9 @@ The live query returned **33** closed Pantree tickets. All **33** had at least o
 
 - [SRV-111623](https://mishipay.atlassian.net/browse/SRV-111623): the new store has been created and is live.
 - [SRV-110868](https://mishipay.atlassian.net/browse/SRV-110868): the comment says both issues are resolved, and a later comment from the store confirms that. The comments do not describe the change.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**12** closed tickets link to an OCR ticket and **3** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

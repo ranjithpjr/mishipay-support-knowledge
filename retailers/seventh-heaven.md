@@ -49,3 +49,9 @@ The live query returned **57** closed seventh heaven tickets. All **57** had at 
 - [SRV-121653](https://mishipay.atlassian.net/browse/SRV-121653): the comment says the information needed for the payment issue was provided and the payment issue was resolved. It does not describe the change.
 - [SRV-121813](https://mishipay.atlassian.net/browse/SRV-121813): the comment says MishiPay does not have access to the merchant statements, so they cannot be shared.
 - Other closes say the issue is resolved and do not describe the change ([SRV-121941](https://mishipay.atlassian.net/browse/SRV-121941)).
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**8** closed tickets link to an OCR ticket and **5** link to a DEP ticket. One of the OCR links is [SRV-121647](https://mishipay.atlassian.net/browse/SRV-121647), which is filed under both MishiPay and seventh heaven. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

@@ -68,3 +68,9 @@ Comments were read on all **116** closed MLSE tickets. **100** had at least one 
 - **Gift card.** [SRV-117577](https://mishipay.atlassian.net/browse/SRV-117577): the comment asks for the order, the device, a video, and whether the gift-card charge should be reversed. It does not say the charge was reversed. Other gift-card tickets in this set say they are duplicates of a linked working ticket ([SRV-117575](https://mishipay.atlassian.net/browse/SRV-117575)).
 - **YellowDog sales file.** [SRV-118778](https://mishipay.atlassian.net/browse/SRV-118778) has 38 comments, and only the newest 10 were returned. The newest comment says the issue is resolved and the ticket is being closed. It does not describe the change. The older comments were not read.
 - **Black Friday BOGO memo.** [SRV-120600](https://mishipay.atlassian.net/browse/SRV-120600): the only comment says the team is looking into it. No resolution is stated.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**20** closed tickets link to an OCR ticket and **4** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

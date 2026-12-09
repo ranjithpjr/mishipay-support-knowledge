@@ -57,3 +57,11 @@ The 7 tickets from the extract:
 - [SRV-270](https://mishipay.atlassian.net/browse/SRV-270): the comment says the ticket was moved to another project. No fix is stated on this ticket.
 - [SRV-158](https://mishipay.atlassian.net/browse/SRV-158) has 18 comments, and only the newest 10 were returned. Those comments describe the Scan & Go popups, including a message for a restricted item and a message that would be wrong for an item that has RFID. They do not state a completed fix.
 - [SRV-308](https://mishipay.atlassian.net/browse/SRV-308): the double charge was being investigated. The comments read do not say a refund was made.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**3** closed tickets link to an OCR ticket and **0** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The three OCR links are [SRV-120165](https://mishipay.atlassian.net/browse/SRV-120165) ([OCR-3448](https://mishipay.atlassian.net/browse/OCR-3448)), [SRV-746](https://mishipay.atlassian.net/browse/SRV-746) ([OCR-419](https://mishipay.atlassian.net/browse/OCR-419)), and [SRV-800](https://mishipay.atlassian.net/browse/SRV-800) ([OCR-499](https://mishipay.atlassian.net/browse/OCR-499)).
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

@@ -51,3 +51,9 @@ The live query returned **53** closed Eighteen degrees tickets. **51** had at le
 
 - [SRV-117078](https://mishipay.atlassian.net/browse/SRV-117078): the default coupon at the head-office store was changed from 5% to 20%, so every item gets 20%. The comment says that change is done and asks the store to validate. A later comment asks whether a 10% discount at three other stores can have a further 5% applied on top. That question is not answered in the comments read.
 - [SRV-116752](https://mishipay.atlassian.net/browse/SRV-116752): the ticket was closed because there was no reply, on the assumption that the issue is resolved. That assumption is **unconfirmed**.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**19** closed tickets link to an OCR ticket and **8** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.

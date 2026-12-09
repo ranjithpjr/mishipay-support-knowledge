@@ -106,3 +106,20 @@ Comment pass on 9 Dec 2026 (Asia/Calcutta). The query returned **300** closed ti
 3 further repeated summaries are not listed.
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**86** closed tickets link to an OCR ticket and **4** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+A linked comment states a fix on these tickets:
+
+- [OCR-1189](https://mishipay.atlassian.net/browse/OCR-1189) ([SRV-109981](https://mishipay.atlassian.net/browse/SRV-109981)) says the issue has been fixed and the inventory has been moved back to the new services.
+- [OCR-2577](https://mishipay.atlassian.net/browse/OCR-2577) ([SRV-116476](https://mishipay.atlassian.net/browse/SRV-116476)) says the change was deployed to production and does not describe it.
+
+These are not completed production fixes:
+
+- [OCR-1549](https://mishipay.atlassian.net/browse/OCR-1549) ([SRV-111178](https://mishipay.atlassian.net/browse/SRV-111178)) says a fixed-discount priority was computed by dividing the discount by 10,000, so a discount of 0.05 produced a priority the promo service rejected. The comment says the code was updated and still needed to be deployed to production.
+- [OCR-403](https://mishipay.atlassian.net/browse/OCR-403) ([SRV-736](https://mishipay.atlassian.net/browse/SRV-736)) says the change was a single letter and that it was already on production, then asks for a test. A later comment still talks about pushing it to production. The thread does not record a completed test.
+- [DEP-3029](https://mishipay.atlassian.net/browse/DEP-3029) ([SRV-110435](https://mishipay.atlassian.net/browse/SRV-110435)) restates the paper-bag request. Its comments do not state a fix.
+
+The other linked OCR and DEP tickets do not state what changed, so those fixes are **unconfirmed**.

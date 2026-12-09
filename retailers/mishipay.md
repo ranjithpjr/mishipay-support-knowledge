@@ -104,3 +104,15 @@ Comment pass on 9 Dec 2026 (Asia/Calcutta). All **1,369** closed tickets were re
 98 further repeated summaries are not listed.
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**245** closed tickets link to an OCR ticket and **11** link to a DEP ticket. One of the OCR links is [SRV-121647](https://mishipay.atlassian.net/browse/SRV-121647), which is filed under both MishiPay and seventh heaven. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+A linked comment states a fix on these tickets:
+
+- [OCR-1159](https://mishipay.atlassian.net/browse/OCR-1159) ([SRV-109944](https://mishipay.atlassian.net/browse/SRV-109944)) says the error was `card_type` not being sent by Checkout.com, and that this was fixed and deployed. The comment does not describe the code change.
+- [OCR-1248](https://mishipay.atlassian.net/browse/OCR-1248) ([SRV-110143](https://mishipay.atlassian.net/browse/SRV-110143)) describes a `total_vat` KeyError while showing a kiosk receipt, and a later comment says the change was deployed to production. The comment does not describe the change.
+- [OCR-1690](https://mishipay.atlassian.net/browse/OCR-1690) ([SRV-111610](https://mishipay.atlassian.net/browse/SRV-111610)), [OCR-1705](https://mishipay.atlassian.net/browse/OCR-1705) ([SRV-111651](https://mishipay.atlassian.net/browse/SRV-111651)), [OCR-1706](https://mishipay.atlassian.net/browse/OCR-1706) ([SRV-111652](https://mishipay.atlassian.net/browse/SRV-111652)), and [OCR-2507](https://mishipay.atlassian.net/browse/OCR-2507) say the change was deployed to production and do not describe it. OCR-2507 is linked from 17 tickets, including [SRV-115996](https://mishipay.atlassian.net/browse/SRV-115996).
+
+The other linked OCR and DEP tickets do not state what changed, so those fixes are **unconfirmed**.

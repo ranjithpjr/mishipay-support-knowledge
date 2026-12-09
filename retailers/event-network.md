@@ -82,3 +82,18 @@ Comment pass on 9 Dec 2026 (Asia/Calcutta). All **725** closed tickets were retu
 50 further repeated summaries are not listed.
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**155** closed tickets link to an OCR ticket and **121** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+A linked comment states a fix on these tickets:
+
+- [OCR-4027](https://mishipay.atlassian.net/browse/OCR-4027) ([SRV-123912](https://mishipay.atlassian.net/browse/SRV-123912)) says the front end checked store flags on the parent store instead of the store where the user logged in. A later comment says the fix was deployed to production.
+- [OCR-4071](https://mishipay.atlassian.net/browse/OCR-4071) ([SRV-123792](https://mishipay.atlassian.net/browse/SRV-123792)) says the basket was fixed for both orders and the poslogs were reposted. It does not describe the basket change.
+- [OCR-2361](https://mishipay.atlassian.net/browse/OCR-2361) ([SRV-115177](https://mishipay.atlassian.net/browse/SRV-115177)) says the issue was fixed in Airflow and the files were reshipped.
+- [OCR-2518](https://mishipay.atlassian.net/browse/OCR-2518) ([SRV-116099](https://mishipay.atlassian.net/browse/SRV-116099)) says the change was deployed to production and communicated to the client. [OCR-1956](https://mishipay.atlassian.net/browse/OCR-1956) ([SRV-113465](https://mishipay.atlassian.net/browse/SRV-113465)) says the fix was deployed to production that morning, and asks whether the data still needs to be reposted or the client will correct it. [OCR-1494](https://mishipay.atlassian.net/browse/OCR-1494) ([SRV-111010](https://mishipay.atlassian.net/browse/SRV-111010)) says backend changes were deployed to production. None of these three describe the change.
+
+[DEP-8006](https://mishipay.atlassian.net/browse/DEP-8006) ([SRV-119944](https://mishipay.atlassian.net/browse/SRV-119944)) asks for a Verifone card terminal to be set up. The DEP comments do not say the setup was finished, so that setup is **unconfirmed**.
+
+The other linked OCR and DEP tickets do not state what changed, so those fixes are **unconfirmed**.

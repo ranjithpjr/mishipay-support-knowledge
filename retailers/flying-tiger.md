@@ -175,3 +175,27 @@ Counts here are inside the 2,509.
 - **Payout download.** [SRV-119087](https://mishipay.atlassian.net/browse/SRV-119087): the comment says the payout download option is now visible on the dashboard and asks the store to verify.
 
 Anything not tied to a comment above is **unconfirmed**.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**1,009** closed tickets link to an OCR ticket and **35** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+A linked comment states a fix on these tickets:
+
+- 21 OCR tickets, linked from 25 SRV tickets, say the issue is fixed with cash-desk build Cashdesk_V02.00.27. One of them is [OCR-2087](https://mishipay.atlassian.net/browse/OCR-2087) on [SRV-114432](https://mishipay.atlassian.net/browse/SRV-114432). The comment does not describe the change inside that build.
+- [OCR-2080](https://mishipay.atlassian.net/browse/OCR-2080) on [SRV-114399](https://mishipay.atlassian.net/browse/SRV-114399) says a new app was deployed to fix double charges. [OCR-2058](https://mishipay.atlassian.net/browse/OCR-2058) ([SRV-114236](https://mishipay.atlassian.net/browse/SRV-114236)), [OCR-2041](https://mishipay.atlassian.net/browse/OCR-2041) ([SRV-113966](https://mishipay.atlassian.net/browse/SRV-113966)), and [OCR-1789](https://mishipay.atlassian.net/browse/OCR-1789) ([SRV-111942](https://mishipay.atlassian.net/browse/SRV-111942)) say a new app or the latest versions were deployed and fixed the issue. [OCR-3938](https://mishipay.atlassian.net/browse/OCR-3938) ([SRV-123368](https://mishipay.atlassian.net/browse/SRV-123368)) says the issue is fixed and is part of the new builds. None of these comments describe the change.
+- [OCR-2077](https://mishipay.atlassian.net/browse/OCR-2077) ([SRV-114349](https://mishipay.atlassian.net/browse/SRV-114349)) says a fee issue has been fixed, with no method. [OCR-2084](https://mishipay.atlassian.net/browse/OCR-2084) ([SRV-114427](https://mishipay.atlassian.net/browse/SRV-114427)) says it is fixed and reflecting correctly. [OCR-2810](https://mishipay.atlassian.net/browse/OCR-2810) says the issue has been fixed, with no method. OCR-2810 is linked from 16 tickets, including [SRV-117244](https://mishipay.atlassian.net/browse/SRV-117244).
+- [OCR-1811](https://mishipay.atlassian.net/browse/OCR-1811) (linked from [SRV-112072](https://mishipay.atlassian.net/browse/SRV-112072), [SRV-112086](https://mishipay.atlassian.net/browse/SRV-112086), and [SRV-112094](https://mishipay.atlassian.net/browse/SRV-112094)) says receipt items that were overwritten in a transaction kept the original price, including when a return price override increased the price. A check was added, and a later comment says that change is already deployed to production.
+- [OCR-1802](https://mishipay.atlassian.net/browse/OCR-1802) ([SRV-112027](https://mishipay.atlassian.net/browse/SRV-112027)) says the fix was deployed to production. The comment also says the transaction that had already gone through cannot be changed.
+- [OCR-2480](https://mishipay.atlassian.net/browse/OCR-2480) ([SRV-115868](https://mishipay.atlassian.net/browse/SRV-115868)) says version 2.0.5(73)-prod was deployed and that no blank screen was reported after that.
+- [OCR-1329](https://mishipay.atlassian.net/browse/OCR-1329) ([SRV-110499](https://mishipay.atlassian.net/browse/SRV-110499), [SRV-110529](https://mishipay.atlassian.net/browse/SRV-110529)) and [OCR-1320](https://mishipay.atlassian.net/browse/OCR-1320) ([SRV-110437](https://mishipay.atlassian.net/browse/SRV-110437), [SRV-110447](https://mishipay.atlassian.net/browse/SRV-110447)) say the affected items were re-uploaded from the latest inventory files with the fixed inventory upload script. OCR-1329 also says a surprise-bag fix was deployed and verified.
+- [OCR-1220](https://mishipay.atlassian.net/browse/OCR-1220) ([SRV-110052](https://mishipay.atlassian.net/browse/SRV-110052)) and [OCR-1221](https://mishipay.atlassian.net/browse/OCR-1221) ([SRV-110053](https://mishipay.atlassian.net/browse/SRV-110053)) say regenerating for the right business dates fixed the issue on 21 July.
+- [OCR-4001](https://mishipay.atlassian.net/browse/OCR-4001) ([SRV-123545](https://mishipay.atlassian.net/browse/SRV-123545)) says settlements through the 20th were fixed for DK and SE. [OCR-3978](https://mishipay.atlassian.net/browse/OCR-3978) ([SRV-123590](https://mishipay.atlassian.net/browse/SRV-123590)) says settlements were fixed through 20 October.
+- [DEP-13429](https://mishipay.atlassian.net/browse/DEP-13429) ([SRV-123527](https://mishipay.atlassian.net/browse/SRV-123527)) says a full-screen option was added for the receipt image, and a later comment says that change was deployed to production.
+
+These are not completed fixes:
+
+- [OCR-2095](https://mishipay.atlassian.net/browse/OCR-2095) ([SRV-114420](https://mishipay.atlassian.net/browse/SRV-114420)) says a duplicate entry on the payments side was fixed, and that a discrepancy was still open before the poslog was run.
+- [DEP-3424](https://mishipay.atlassian.net/browse/DEP-3424) ([SRV-111344](https://mishipay.atlassian.net/browse/SRV-111344)) describes a possible workaround of reversing Arabic text in the receipt data, and says that workaround still needed to be added on the backend. It does not say the workaround was applied.
+
+The other linked OCR and DEP tickets do not state what changed, so those fixes are **unconfirmed**.

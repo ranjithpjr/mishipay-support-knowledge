@@ -59,3 +59,9 @@ The live query returned **81** closed KikoMilano tickets. All **81** had at leas
 - Orders were posted into the retailer file on [SRV-120658](https://mishipay.atlassian.net/browse/SRV-120658) and [SRV-120924](https://mishipay.atlassian.net/browse/SRV-120924). The file names are not copied here.
 - [SRV-119276](https://mishipay.atlassian.net/browse/SRV-119276): the comment says access was provided to all Kiko stores. Account names are not copied here.
 - [SRV-122640](https://mishipay.atlassian.net/browse/SRV-122640): the comment says orders will be posted once the issue is resolved, and asks support to tell the staff that. It does not say the orders were posted.
+
+## Linked OCR and DEP, 9 Dec 2026 (Asia/Calcutta)
+
+**11** closed tickets link to an OCR ticket and **2** link to a DEP ticket. Those linked tickets were read. Where a linked ticket has more than 10 comments, only the newest 10 were returned. A linked ticket being closed is not a fix.
+
+The linked comments do not state what changed, so the fix is **unconfirmed**.
