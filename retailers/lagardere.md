@@ -49,3 +49,11 @@ No summary repeats more than once in this extract.
 - [SRV-684](https://mishipay.atlassian.net/browse/SRV-684) (20 Apr 2021, category not set, Done): Paradies Stores Error in App
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **20** closed Lagardere tickets. All **20** had at least one comment. On **3** tickets only the newest 10 comments were returned.
+
+- [SRV-52](https://mishipay.atlassian.net/browse/SRV-52): the deployment lets registered ADP staff receive a discount. The comment asks whether that staff promotion applies only in airport stores. The comments read do not answer that.
+- [SRV-61](https://mishipay.atlassian.net/browse/SRV-61): barcodes were shared for the bakery menu and the hot-drinks menu. The barcodes are not copied here.
+- [SRV-116](https://mishipay.atlassian.net/browse/SRV-116): a cron job was disabled because poslog creation was erroring.

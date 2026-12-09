@@ -59,3 +59,10 @@ No comment or root-cause text was retrieved beyond the resolution field. The ope
 - [SRV-124632](https://mishipay.atlassian.net/browse/SRV-124632) (01 Dec 2026, Kiosk, Done): summary withheld
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **25** closed NaturesLab tickets. **22** had at least one comment and **3** had none. On **2** tickets only the newest 10 comments were returned.
+
+- [SRV-121932](https://mishipay.atlassian.net/browse/SRV-121932): the comment says the item was corrected and should work. It does not describe the correction.
+- [SRV-121695](https://mishipay.atlassian.net/browse/SRV-121695): a comment says the ticket was marked done without saying what was done. Names and staff QR codes on other tickets are not copied here.

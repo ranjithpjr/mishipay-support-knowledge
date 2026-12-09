@@ -51,3 +51,11 @@ No comment or root-cause text was retrieved beyond the resolution field. The ope
 8. **2 tickets.** Add this invoice_Kiko's_Panorama. Examples: [SRV-121030](https://mishipay.atlassian.net/browse/SRV-121030), [SRV-122283](https://mishipay.atlassian.net/browse/SRV-122283).
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **81** closed KikoMilano tickets. All **81** had at least one comment. None were limited to the newest 10.
+
+- Orders were posted into the retailer file on [SRV-120658](https://mishipay.atlassian.net/browse/SRV-120658) and [SRV-120924](https://mishipay.atlassian.net/browse/SRV-120924). The file names are not copied here.
+- [SRV-119276](https://mishipay.atlassian.net/browse/SRV-119276): the comment says access was provided to all Kiko stores. Account names are not copied here.
+- [SRV-122640](https://mishipay.atlassian.net/browse/SRV-122640): the comment says orders will be posted once the issue is resolved, and asks support to tell the staff that. It does not say the orders were posted.

@@ -31,3 +31,7 @@ No summary repeats more than once in this extract.
 - [SRV-123597](https://mishipay.atlassian.net/browse/SRV-123597) (09 Oct 2026, Others, Not an issue): summary withheld
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **1** closed marketing-emails ticket. It had a comment. No comment states what fixed the issue.

@@ -42,3 +42,9 @@ These are resolution-field names, not a description of the fix.
 4. **2 tickets.** Scan & Go Pricing API is Down. Examples: [SRV-123055](https://mishipay.atlassian.net/browse/SRV-123055), [SRV-123056](https://mishipay.atlassian.net/browse/SRV-123056).
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **50** closed Carters tickets. **45** had at least one comment and **5** had none. On **4** tickets only the newest 10 comments were returned.
+
+- [SRV-111552](https://mishipay.atlassian.net/browse/SRV-111552): the users have access to the live Alpharetta store. The comment says they did not receive the welcome email that lets them create the login. Account names are not copied here.

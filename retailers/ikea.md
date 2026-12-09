@@ -56,3 +56,7 @@ These are resolution-field names, not a description of the fix.
 - [SRV-124406](https://mishipay.atlassian.net/browse/SRV-124406) (19 Nov 2026, POS Log, Done): Missing Transaction MPOS
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **19** closed IKEA tickets. **18** had at least one comment and **1** had none. On **1** ticket only the newest 10 comments were returned. No comment states what fixed the issue.

@@ -55,3 +55,11 @@ No comment or root-cause text was retrieved beyond the resolution field. The ope
 9. **2 tickets.** summary withheld (personal data risk). Examples: [SRV-123821](https://mishipay.atlassian.net/browse/SRV-123821), [SRV-123425](https://mishipay.atlassian.net/browse/SRV-123425).
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **77** closed Hudson tickets. **75** had at least one comment and **2** had none. On **16** tickets only the newest 10 comments were returned.
+
+- [SRV-120711](https://mishipay.atlassian.net/browse/SRV-120711): users were created for a store and an mPOS login QR code was attached. The QR code and the user names are not copied here.
+- [SRV-122715](https://mishipay.atlassian.net/browse/SRV-122715): two barcodes for one item were in the inventory. A clean import was run for all stores, and the comment says the item updated. A later comment says the issue is resolved and asks the store to verify.
+- Other closes say the issue is resolved and do not describe the change ([SRV-122148](https://mishipay.atlassian.net/browse/SRV-122148)).

@@ -49,3 +49,10 @@ No summary repeats more than once in this extract.
 - [SRV-836](https://mishipay.atlassian.net/browse/SRV-836) (09 Aug 2021, Scan/Basket, Canceled): summary withheld
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **15** closed Dufry tickets. All **15** had at least one comment. On **1** ticket only the newest 10 comments were returned.
+
+- [SRV-193](https://mishipay.atlassian.net/browse/SRV-193): the comment says the promotion does not apply on these items for that reason. The sentence does not state a fix.
+- [SRV-208](https://mishipay.atlassian.net/browse/SRV-208): the comment says MishiPay does not have Adyen portal access for Dufry.

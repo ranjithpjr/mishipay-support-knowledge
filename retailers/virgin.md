@@ -49,3 +49,10 @@ No comment or root-cause text was retrieved beyond the resolution field. The ope
 7. **2 tickets.** Poslog file for Virgin Store 416. Examples: [SRV-110593](https://mishipay.atlassian.net/browse/SRV-110593), [SRV-110632](https://mishipay.atlassian.net/browse/SRV-110632).
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **85** closed Virgin tickets. **83** had at least one comment and **2** had none. On **7** tickets only the newest 10 comments were returned.
+
+- [SRV-114608](https://mishipay.atlassian.net/browse/SRV-114608): the comment says the order was posted to the Virgin system and names the poslog file. The filename is not copied here.
+- [SRV-111044](https://mishipay.atlassian.net/browse/SRV-111044): the comment says this kind of issue often triggers an automatic refund from the bank within a few hours. It does not say a refund was started on this ticket.

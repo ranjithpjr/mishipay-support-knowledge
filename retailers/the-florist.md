@@ -34,3 +34,12 @@ These are resolution-field names, not a description of the fix.
 3. **2 tickets.** Creation of Barcode. Examples: [SRV-122139](https://mishipay.atlassian.net/browse/SRV-122139), [SRV-122242](https://mishipay.atlassian.net/browse/SRV-122242).
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **39** closed The Florist tickets. All **39** had at least one comment. On **1** ticket only the newest 10 comments were returned.
+
+- [SRV-121053](https://mishipay.atlassian.net/browse/SRV-121053): the items were imported, and the barcodes were added on the same sheet.
+- [SRV-121676](https://mishipay.atlassian.net/browse/SRV-121676): the comment says the item has been created and asks the store to verify.
+- [SRV-121798](https://mishipay.atlassian.net/browse/SRV-121798): the printer prints receipts and does not print the closing-shift summary. No fix is stated.
+- Other closes say the request is resolved and do not describe the change ([SRV-122175](https://mishipay.atlassian.net/browse/SRV-122175)).

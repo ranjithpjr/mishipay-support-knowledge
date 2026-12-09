@@ -39,3 +39,11 @@ These are resolution-field names, not a description of the fix.
    Root cause field on one ticket in the group: The issue was specific to an Item. we confirmed all is well with the specific Item. We have asked for more information.
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **58** closed Eroski tickets. **57** had at least one comment and **1** had none. On **3** tickets only the newest 10 comments were returned.
+
+- [SRV-216](https://mishipay.atlassian.net/browse/SRV-216): prices in the files from Eroski were imported. The struck-through price on the yellow percent-off labels was not in those files. By the time the store was checked, the promotion had expired and the labels were gone.
+- [SRV-217](https://mishipay.atlassian.net/browse/SRV-217): the comment says the change has been deployed on production and is working.
+- On 2 tickets the closing comment says the issue has been resolved and does not describe the change ([SRV-841](https://mishipay.atlassian.net/browse/SRV-841)).

@@ -52,3 +52,10 @@ No comment or root-cause text was retrieved beyond the resolution field. The ope
 - [SRV-114596](https://mishipay.atlassian.net/browse/SRV-114596) (18 Dec 2023, Others, Done): evokes poslog error
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **16** closed Evokes Cuisine tickets. **15** had at least one comment and **1** had none. On **1** ticket only the newest 10 comments were returned.
+
+- [SRV-111220](https://mishipay.atlassian.net/browse/SRV-111220): a QR code for admin mode was attached, and the store was asked whether it worked. The QR code is not copied here. The comments read do not say the store confirmed it.
+- [SRV-111305](https://mishipay.atlassian.net/browse/SRV-111305): barcode search and item-name search had both been enabled and were causing application problems. The comment points to Search under Help. It does not say the name search was removed.

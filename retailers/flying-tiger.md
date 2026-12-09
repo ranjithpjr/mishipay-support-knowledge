@@ -45,7 +45,7 @@ Most ServiceNow copies in the recent sample are closed as Done without a written
 
 ## Comment pass, 9 Dec 2026 (Asia/Calcutta)
 
-Jira still has **10,368** closed Flying Tiger tickets. Comments were read on **7,376** of them, in four slices.
+Jira still has **10,368** closed Flying Tiger tickets. Comments were read on all **10,368**, in five slices.
 
 First slice, **1,961** tickets:
 
@@ -103,7 +103,45 @@ Counts here are inside the 793.
 - **Printer cable.** [SRV-111437](https://mishipay.atlassian.net/browse/SRV-111437): the comment asks the store to unplug the printer cable, reconnect it, restart the device, and say whether printing works. A confirmation is not in the comments.
 - **Store QR.** [SRV-111840](https://mishipay.atlassian.net/browse/SRV-111840): the comment says the QR code is working on both Android and iOS, and asks whether the store still sees the problem.
 
-Not read: **2,992** closed tickets created before 1 Oct 2023 (2,158 from 1 Oct 2023 through 31 Dec 2023, 529 in 2022, 234 in 2021, and 71 before 2021).
+### Fifth slice (before 1 Oct 2023)
+
+Every closed ticket created before 1 Oct 2023: **2,992**.
+
+- 1 Oct 2023 through 31 Dec 2023: **2,158**. **1,877** had at least one comment and **281** had none. On **3** tickets only the newest 10 comments were returned.
+- 2022: **529**. **519** had at least one comment and **10** had none. On **29** tickets only the newest 10 comments were returned.
+- 2021: **234**. All **234** had at least one comment. On **17** tickets only the newest 10 comments were returned.
+- Before 2021: **71**. All **71** had at least one comment. On **10** tickets only the newest 10 comments were returned.
+
+October–December 2023, inside the 2,158:
+
+- **New application.** On 183 tickets a comment says the new application that was deployed has fixed the issue ([SRV-112772](https://mishipay.atlassian.net/browse/SRV-112772)). The comment does not describe the change inside that application. On 6 tickets a comment says a newer cash-desk version was deployed that day to fix crashes ([SRV-114564](https://mishipay.atlassian.net/browse/SRV-114564)). On 14 tickets a comment says the issue should be resolved by the new version ([SRV-114156](https://mishipay.atlassian.net/browse/SRV-114156)).
+- **Worker IDs.** On 126 tickets a comment says worker ID creation is still in progress ([SRV-112456](https://mishipay.atlassian.net/browse/SRV-112456)). That is not a completed creation. On 2 tickets a comment says the users were created. The ids and PINs are not copied here.
+- **Double charge.** On 30 tickets a comment says the refund for the second charge was initiated and will show on the customer account in 3 to 5 working days ([SRV-114335](https://mishipay.atlassian.net/browse/SRV-114335)).
+- **Payment outage.** On 5 tickets a comment says a payment outage on the MishiPay side stopped the service and that this has been fixed ([SRV-113321](https://mishipay.atlassian.net/browse/SRV-113321)). The comment does not describe the change.
+- **Staff discount.** On 5 tickets a comment says the store was called and the staff discount barcode was shared ([SRV-112552](https://mishipay.atlassian.net/browse/SRV-112552)). The barcode is not copied here.
+- **Refund QR.** On 5 tickets a comment says they are still working on refunds by QR code no matter how old the order is ([SRV-112327](https://mishipay.atlassian.net/browse/SRV-112327)). It does not say that change was finished.
+
+2022, inside the 529:
+
+- **Dashboard login.** Comments tell the store to open the dashboard and use Forgot Password. The email address is the username. Addresses are not copied here ([SRV-110234](https://mishipay.atlassian.net/browse/SRV-110234)). [SRV-110528](https://mishipay.atlassian.net/browse/SRV-110528): a user was created with analytics-only access, and the comment asks whether refund access is needed as well.
+- **Promotion.** [SRV-110010](https://mishipay.atlassian.net/browse/SRV-110010): the comment says the promotion has been set up and would be live on 1 September.
+- **Daily call.** [SRV-110641](https://mishipay.atlassian.net/browse/SRV-110641): the comment says the daily call confirmed the issue was resolved. It does not describe the change.
+- **Files.** [SRV-110318](https://mishipay.atlassian.net/browse/SRV-110318): the comment says the latest files will be imported once they arrive. It does not say they were imported.
+
+2021, inside the 234:
+
+- On 14 tickets the closing comment says the issue has been resolved and does not describe the change ([SRV-808](https://mishipay.atlassian.net/browse/SRV-808)).
+- [SRV-1012](https://mishipay.atlassian.net/browse/SRV-1012): Apple Pay was fixed on the MishiPay side. The comment does not describe the change.
+- [SRV-927](https://mishipay.atlassian.net/browse/SRV-927): the comment says the issue should be resolved once the file import happens. It does not say the import finished.
+
+Before 2021, inside the 71:
+
+- [SRV-301](https://mishipay.atlassian.net/browse/SRV-301): the comment says the issue was resolved by updating the Scandit SDK, and asks the store to scan product barcodes again.
+- [SRV-318](https://mishipay.atlassian.net/browse/SRV-318): the exit QR code scan is disabled.
+- [SRV-370](https://mishipay.atlassian.net/browse/SRV-370): dashboard app version 2.0.4 resolved the bottle-deposit issue and the cross-store refund issue.
+- [SRV-386](https://mishipay.atlassian.net/browse/SRV-386): the comment says the issue has been fixed and deployed.
+
+Anything not tied to a comment above is **unconfirmed**.
 
 Counts in the first list below are inside the 1,961, not inside all 10,368. What those comments say:
 

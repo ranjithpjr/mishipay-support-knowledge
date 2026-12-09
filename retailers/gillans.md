@@ -37,3 +37,7 @@ No summary repeats more than once in this extract.
 - [SRV-121992](https://mishipay.atlassian.net/browse/SRV-121992) (24 Mar 2026, Kiosk, Done): Gillan's canadian spark Elo device issue
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **6** closed Gillans tickets. **5** had at least one comment and **1** had none. No comment states what fixed the issue.

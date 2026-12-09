@@ -47,3 +47,10 @@ No comment or root-cause text was retrieved beyond the resolution field. The ope
 - [SRV-116177](https://mishipay.atlassian.net/browse/SRV-116177) (05 Jun 2024, Dashboard, Done): MishiPay account manager
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **13** closed Emma's Garden tickets. All **13** had at least one comment. On **2** tickets only the newest 10 comments were returned.
+
+- [SRV-111825](https://mishipay.atlassian.net/browse/SRV-111825): the product barcode in the file was priced at zero, so it was not imported.
+- [SRV-111003](https://mishipay.atlassian.net/browse/SRV-111003): the comment says the issue was fixed and the missing days’ files were shared. It does not describe the change.

@@ -40,3 +40,10 @@ No summary repeats more than once in this extract.
 - [SRV-941](https://mishipay.atlassian.net/browse/SRV-941) (08 Oct 2021, Scan/Basket, Not an issue): summary withheld
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **7** closed SPAR tickets. All **7** had at least one comment. On **1** ticket only the newest 10 comments were returned.
+
+- [SRV-811](https://mishipay.atlassian.net/browse/SRV-811): the extra charge was refunded as a voucher, and the ticket was closed because that refund was provided. The amount is not copied here.
+- [SRV-875](https://mishipay.atlassian.net/browse/SRV-875): the comment says the issue is believed to be resolved. It does not describe the change. That belief is **unconfirmed**.

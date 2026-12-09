@@ -35,3 +35,7 @@ No summary repeats more than once in this extract.
 - [SRV-289](https://mishipay.atlassian.net/browse/SRV-289) (29 Oct 2020, category not set, Done): summary withheld
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **5** closed Picwic tickets. All **5** had at least one comment. No comment states what fixed the issue.

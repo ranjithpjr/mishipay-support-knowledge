@@ -38,3 +38,9 @@ No comment or root-cause text was retrieved beyond the resolution field. The ope
 - [SRV-113503](https://mishipay.atlassian.net/browse/SRV-113503) (06 Nov 2023, Infrastructure, Done): 041 BloomingWearStoreType D365 Promotion Fetch error - page number 1 records per page 50 status c...
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **7** closed Blooming wear tickets. All **7** had at least one comment. On **2** tickets only the newest 10 comments were returned.
+
+- [SRV-111892](https://mishipay.atlassian.net/browse/SRV-111892): the comment says it was a configuration issue, resolved the same day, and the transactions were posted. It does not describe the configuration change.

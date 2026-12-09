@@ -39,3 +39,10 @@ No comment or root-cause text was retrieved beyond the resolution field. The ope
 No summary repeats more than once in this extract.
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **50** closed Nude Foods Market tickets. All **50** had at least one comment. On **4** tickets only the newest 10 comments were returned.
+
+- [SRV-108802](https://mishipay.atlassian.net/browse/SRV-108802): the comment says the issue has been fixed. It does not describe the change.
+- [SRV-907](https://mishipay.atlassian.net/browse/SRV-907): the linked OCR was resolved, and a later comment says the change was still in test, so the ticket would stay open until it was confirmed on production. The comments read do not say it reached production.

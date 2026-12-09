@@ -46,3 +46,11 @@ These are resolution-field names, not a description of the fix.
 5. **2 tickets.** [EXT] MishiPay Dashboard - Complete Sign Up. Examples: [SRV-110405](https://mishipay.atlassian.net/browse/SRV-110405), [SRV-110406](https://mishipay.atlassian.net/browse/SRV-110406).
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **48** closed Loves tickets. **47** had at least one comment and **1** had none. On **6** tickets only the newest 10 comments were returned.
+
+- [SRV-111417](https://mishipay.atlassian.net/browse/SRV-111417): the tender-type fix was deployed to production, and new transaction logs use the correct mapping. The comment asks whether older logs should be regenerated. A later comment says it is working. Stripe also confirmed a separate cardholder-verification point. The comment does not say the older logs were regenerated.
+- [SRV-111411](https://mishipay.atlassian.net/browse/SRV-111411): the ticket was closed because a fix was deployed to generate the log files.
+- [SRV-111006](https://mishipay.atlassian.net/browse/SRV-111006): the comment says the issue has been fixed and the version is on the linked OCR. The version is not copied here.

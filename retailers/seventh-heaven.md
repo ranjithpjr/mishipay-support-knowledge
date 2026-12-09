@@ -40,3 +40,12 @@ No comment or root-cause text was retrieved beyond the resolution field. The ope
 1. **2 tickets.** 7th Heaven Rugby. Examples: [SRV-122375](https://mishipay.atlassian.net/browse/SRV-122375), [SRV-122389](https://mishipay.atlassian.net/browse/SRV-122389).
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **57** closed seventh heaven tickets. All **57** had at least one comment. On **4** tickets only the newest 10 comments were returned.
+
+- [SRV-121000](https://mishipay.atlassian.net/browse/SRV-121000): the comment says the payment issue has been resolved. It does not describe the change.
+- [SRV-121653](https://mishipay.atlassian.net/browse/SRV-121653): the comment says the information needed for the payment issue was provided and the payment issue was resolved. It does not describe the change.
+- [SRV-121813](https://mishipay.atlassian.net/browse/SRV-121813): the comment says MishiPay does not have access to the merchant statements, so they cannot be shared.
+- Other closes say the issue is resolved and do not describe the change ([SRV-121941](https://mishipay.atlassian.net/browse/SRV-121941)).

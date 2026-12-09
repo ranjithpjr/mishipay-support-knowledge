@@ -31,3 +31,9 @@ No summary repeats more than once in this extract.
 - [SRV-257](https://mishipay.atlassian.net/browse/SRV-257) (19 Oct 2020, category not set, Done): SRV-178 FW: LPRC Demo Mishipay
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **1** closed Nedap ticket. It has more comments than the search returned, so only the newest 10 were read.
+
+- [SRV-257](https://mishipay.atlassian.net/browse/SRV-257): the items were created internally, and each barcode had already been used before. The barcodes are not copied here.

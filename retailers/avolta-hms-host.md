@@ -40,3 +40,10 @@ No comment or root-cause text was retrieved beyond the resolution field. The ope
 4. **2 tickets.** Mishipay 1.2.181 update. Examples: [SRV-124739](https://mishipay.atlassian.net/browse/SRV-124739), [SRV-124668](https://mishipay.atlassian.net/browse/SRV-124668).
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **46** closed Avolta HMS host tickets. **44** had at least one comment and **2** had none. On **8** tickets only the newest 10 comments were returned.
+
+- [SRV-122779](https://mishipay.atlassian.net/browse/SRV-122779): the PEDs were fixed the same day. The comment says the cause was an Aurus SDK upgrade.
+- [SRV-122840](https://mishipay.atlassian.net/browse/SRV-122840): a barcode did not match because of a leading zero. The comment says the fix has to be made on the MishiPay side. It does not say that fix was deployed.

@@ -37,3 +37,11 @@ No comment or root-cause text was retrieved beyond the resolution field. The ope
 2. **2 tickets.** New Device Initiallization. Examples: [SRV-123134](https://mishipay.atlassian.net/browse/SRV-123134), [SRV-123202](https://mishipay.atlassian.net/browse/SRV-123202).
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **32** closed Imtiaz Al Arabia Co tickets. All **32** had at least one comment. On **2** tickets only the newest 10 comments were returned.
+
+- [SRV-122392](https://mishipay.atlassian.net/browse/SRV-122392): the price issue was fixed and the store was asked to validate. A later comment says the price is fixed and the POS log is still failing. A separate ticket was opened for poslogs that were not sent. That later comment does not say the poslog failure was fixed.
+- [SRV-122396](https://mishipay.atlassian.net/browse/SRV-122396): the comment says the issue was fixed and asks whether new orders are updating.
+- [SRV-122353](https://mishipay.atlassian.net/browse/SRV-122353): the comment says the Esper account can be accessed. The login is not copied here.

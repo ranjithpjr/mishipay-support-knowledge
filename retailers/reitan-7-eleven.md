@@ -32,3 +32,7 @@ No summary repeats more than once in this extract.
 - [SRV-110445](https://mishipay.atlassian.net/browse/SRV-110445) (27 Sep 2022, Others, Done): Disable all process related to Reitan 7/11 store
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **2** closed Reitan - 7-Eleven tickets. Both had at least one comment. No comment states what fixed the issue.

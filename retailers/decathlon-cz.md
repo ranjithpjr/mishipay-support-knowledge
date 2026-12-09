@@ -32,3 +32,7 @@ No summary repeats more than once in this extract.
 - [SRV-584](https://mishipay.atlassian.net/browse/SRV-584) (28 Jan 2021, category not set, Done): Translation and technical notes 2 - Scan&Go (Decathlon CZ)
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **3** closed Decathlon CZ tickets. **2** had at least one comment and **1** had none. No comment states what fixed the issue.

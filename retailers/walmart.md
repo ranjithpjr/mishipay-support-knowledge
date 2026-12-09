@@ -44,3 +44,12 @@ No comment or root-cause text was retrieved beyond the resolution field. The ope
 4. **2 tickets.** summary withheld (personal data risk). Examples: [SRV-121792](https://mishipay.atlassian.net/browse/SRV-121792), [SRV-121803](https://mishipay.atlassian.net/browse/SRV-121803).
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **82** closed Walmart tickets. **68** had at least one comment and **14** had none. On **5** tickets only the newest 10 comments were returned.
+
+- [SRV-122476](https://mishipay.atlassian.net/browse/SRV-122476): the comment says the analytics dashboard has been fixed. It does not describe the change.
+- [SRV-119096](https://mishipay.atlassian.net/browse/SRV-119096): a code change was made, and the Walmart inventory-import jobs on production are running. The comment also mentions an age-related update. It does not give the age rule.
+- On several tickets the closing comment says the issue is resolved and does not describe the change ([SRV-121949](https://mishipay.atlassian.net/browse/SRV-121949)).
+- [SRV-121792](https://mishipay.atlassian.net/browse/SRV-121792): the comment says the west-coast mail-room issue is resolved and the ticket is being closed. It does not describe the change.

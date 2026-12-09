@@ -39,3 +39,9 @@ No summary repeats more than once in this extract.
 - [SRV-124552](https://mishipay.atlassian.net/browse/SRV-124552) (26 Nov 2026, Kiosk, Done): summary withheld
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **7** closed Flash Facial tickets. **6** had at least one comment and **1** had none.
+
+- [SRV-122614](https://mishipay.atlassian.net/browse/SRV-122614): the report had a limit on how long a date range could be. The comment says that limit was changed and the report issue is fixed.

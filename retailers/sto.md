@@ -32,3 +32,7 @@ No summary repeats more than once in this extract.
 - [SRV-110550](https://mishipay.atlassian.net/browse/SRV-110550) (17 Oct 2022, Others, Done): Disable STO Product file upload
 
 Anything not tied to a comment, root-cause field, or resolution name above is **unconfirmed**.
+
+## Comment pass, 9 Dec 2026 (Asia/Calcutta)
+
+The live query returned **2** closed STO tickets. Both had at least one comment. No comment states what fixed the issue.
