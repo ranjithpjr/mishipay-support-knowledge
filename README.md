@@ -19,6 +19,26 @@ Use this when a new ticket arrives: find the retailer, match the product and sym
 
 `Organizations = "Flying Tiger"` and `Organizations != "Flying Tiger"` do not cover the 15,713. **262 tickets match neither query.** Whether those have a blank organization is **unconfirmed**.
 
+## Comment pass
+
+On 9 Dec 2026 (Asia/Calcutta) comments were read on closed SRV tickets for five organizations. Nothing was created or edited in Jira. Names, email addresses, phone numbers, postal addresses, staff IDs, and worker PINs from those comments are not copied into the pages.
+
+| Organization | Closed tickets whose comments were requested | Had at least one comment | Newest 10 comments only |
+| --- | ---: | ---: | ---: |
+| Flying Tiger | 1,961 of 10,368 | 1,783 | 70 |
+| eventnetwork.com | 725 of 725 | 717 | 102 |
+| Grandiose | 587 | 562 | 24 |
+| DubaiDutyFree | 346 of 346 | 269 | 3 |
+| MUJI | 300 | 287 | 32 |
+
+**3,618** tickets had at least one comment, and those comment bodies were read. **301** tickets in the same queries had no comments. On the **231** tickets in the last column, Jira returned only the newest 10 comments, so older comments on those tickets were not read.
+
+Flying Tiger slice that was read: every closed ticket created from 1 Jan 2026 through 30 Sep 2026 (**1,561**), plus **400** created from 1 Oct 2026 with keys SRV-123483 through SRV-124060.
+
+Grandiose returned 587 closed tickets on this query. The table below still shows the earlier extract’s 627. MUJI returned 300. The table below still shows 299.
+
+What the comments say is on each retailer’s page. A closed status is still not a remedy. A comment that closes a ticket because nobody replied is marked **unconfirmed** on the page.
+
 Two non-Flying Tiger tickets were not retrieved (one created in 2021, one in 2023 Q2). A search for organizations outside the list below returned only tickets with an empty organization, and those were already in the extract. No extra retailer name turned up.
 
 Retailer is the Jira **Organizations** field. Issue Category is the product or area when it was filled in (kiosk, cash desk, mPOS, Scan & Go, dashboard, and others).
@@ -118,8 +138,10 @@ Names are the organization strings in Jira, including `Loves`, `eventnetwork.com
 
 ## Unconfirmed
 
-- The 262 tickets in neither organization query.
-- The 2 non-Flying Tiger tickets that were not retrieved.
+- The 262 tickets in neither organization query. Their comments were not read.
+- The 2 non-Flying Tiger tickets that were not retrieved. Their comments were not read.
+- Flying Tiger comments not read in the 9 Dec 2026 pass: **7,954** closed tickets created before 1 Jan 2026 (2,056 created in 2025 and 5,898 created before 2025), and **453** closed tickets created on or after 1 Oct 2026 with a key after SRV-124060.
+- Comments not read for every organization other than Flying Tiger, `eventnetwork.com`, Grandiose, DubaiDutyFree, and MUJI. That includes MishiPay (1,369), Stellar (186), Flying tiger Azdea (151), MLSE (116), Paradies (98), My Saloon (92), Virgin (85), Walmart (82), Kiko Milano (81), Hudson (77), Eroski (58), seventh heaven (57), Eighteen degrees (53), Carters (50), Nude Foods Market (50), Loves (48), Avolta HMS host (46), The Florist (39), Vengo (39), Pantree (33), Imtiaz Al Arabia Co (32), Natures Lab (25), and every smaller organization in the table above.
 - Operational fixes on any page that does not quote a comment or root-cause field.
 - Flying Tiger category totals, which do not add up to 10,368.
 - Whether `Flying tiger Azdea` is the same retailer as Flying Tiger.
