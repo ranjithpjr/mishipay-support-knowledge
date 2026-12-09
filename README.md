@@ -157,3 +157,5 @@ Open those issues before treating a fix as known. This draft did not call Jira, 
 ```
 
 To open the local playground, run `npx --yes "@grok/agent-sdk@0.7.8" dev` from `support-desk` and ask the same question. A model reply needs a Cursor credential. The tool call above does not.
+
+When a new SRV ticket arrives, the agent posts the draft to the private Slack channel `support-drafts`. The message contains the ticket key, the retailer, the symptom, and the draft. It does not call Jira, comment on a ticket, or change a ticket's status. Send the ticket to the local route `POST /v1/channels/srv-ticket/ticket` with `ticketKey`, `retailer`, and `symptom`. The same fields work in `post-draft`.
