@@ -50,11 +50,13 @@ export function formatDraftMessage(input: {
   retailer: string;
   symptom: string;
   draftReply: string;
+  fixUnconfirmed: boolean;
 }): string {
   return [
     input.ticketKey,
     `Retailer: ${input.retailer}`,
     `Symptom: ${input.symptom}`,
+    `Fix unconfirmed: ${input.fixUnconfirmed ? "yes" : "no"}`,
     "",
     input.draftReply,
   ].join("\n");
@@ -142,6 +144,7 @@ export async function publishDraft(args: {
     retailer: retailerName,
     symptom: draft.symptom,
     draftReply: draft.draftReply,
+    fixUnconfirmed: draft.fixUnconfirmed,
   });
 
   try {
