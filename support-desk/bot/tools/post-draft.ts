@@ -2,6 +2,7 @@ import { defineTool } from "@grok/agent-sdk/tools";
 import * as z from "zod/v4";
 import { publishDraft } from "../lib/draft-post.js";
 import { fetchTicketComments } from "../lib/jira-comments.js";
+import { jiraReadCaller } from "../lib/jira-mcp.js";
 
 export default defineTool({
   description:
@@ -21,7 +22,7 @@ export default defineTool({
       slack: ctx.host.slack,
       kv: ctx.host.kv,
       loadComments: (key) =>
-        fetchTicketComments((toolName, args) => ctx.host.mcp.callTool("jira", toolName, args), key),
+        fetchTicketComments(jiraReadCaller(ctx.host.mcp), key),
     });
   },
 });

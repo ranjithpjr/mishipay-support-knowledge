@@ -2,6 +2,7 @@ import { defineSchedule } from "@grok/agent-sdk/schedules";
 import { publishDraft } from "../lib/draft-post.js";
 import { fetchFieldChanges } from "../lib/jira-changelog.js";
 import { fetchTicketComments, mcpPayload } from "../lib/jira-comments.js";
+import { jiraReadCaller } from "../lib/jira-mcp.js";
 import { loadSlackDirectory, postUpdateAlert } from "../lib/slack-directory.js";
 import { watchTicketUpdates } from "../lib/srv-updates.js";
 import { WATCH_LIMIT, parseSrvSearch, watchNewSrvTickets, type WatchedTicket } from "../lib/srv-watch.js";
@@ -11,19 +12,20 @@ const SITE = "mishipay.atlassian.net";
 export default defineSchedule({
   cron: "*/5 * * * *",
   async run({ host }) {
-    const callTool = (toolName: string, args: Record<string, unknown>) => host.mcp.callTool("jira", toolName, args);
+    const callTool = jiraReadCaller(host.mcp);
     const justPosted: WatchedTicket[] = [];
     const outcome = await watchNewSrvTickets({
       kv: host.kv,
       search: async (jql) => {
-        const result = await host.mcp.callTool("jira", "searchJiraIssuesUsingJql", {
-          cloudId: SITE,
-          jql,
-          maxResults: WATCH_LIMIT,
-          fields: ["summary", "created", "updated", "assignee", "customfield_10004"],
-          view: "full",
-        });
-        return mcpPayload(result);
+        return mcpPayload(
+          await callTool("searchJiraIssuesUsingJql", {
+            cloudId: SITE,
+            jql,
+            maxResults: WATCH_LIMIT,
+            fields: ["summary", "created", "updated", "assignee", "customfield_10004"],
+            view: "full",
+          }),
+        );
       },
       publish: async (ticket) => {
         const result = await publishDraft({
@@ -52,14 +54,17 @@ export default defineSchedule({
       kv: host.kv,
       justPosted,
       search: async (jql) => {
-        const result = await host.mcp.callTool("jira", "searchJiraIssuesUsingJql", {
-          cloudId: SITE,
-          jql,
-          maxResults: WATCH_LIMIT,
-          fields: ["summary", "created", "updated", "assignee", "customfield_10004"],
-          view: "full",
-        });
-        return parseSrvSearch(mcpPayload(result));
+        return parseSrvSearch(
+          mcpPayload(
+            await callTool("searchJiraIssuesUsingJql", {
+              cloudId: SITE,
+              jql,
+              maxResults: WATCH_LIMIT,
+              fields: ["summary", "created", "updated", "assignee", "customfield_10004"],
+              view: "full",
+            }),
+          ),
+        );
       },
       loadDetail: async (ticketKey) => ({
         comments: await fetchTicketComments(callTool, ticketKey),

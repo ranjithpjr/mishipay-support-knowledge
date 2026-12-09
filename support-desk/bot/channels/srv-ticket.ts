@@ -2,6 +2,7 @@ import { defineChannel, POST } from "@grok/agent-sdk/channels";
 import * as z from "zod/v4";
 import { publishDraft } from "../lib/draft-post.js";
 import { fetchTicketComments } from "../lib/jira-comments.js";
+import { jiraReadCaller } from "../lib/jira-mcp.js";
 
 const bodySchema = z.object({
   ticketKey: z.string().trim().min(4).max(20),
@@ -21,7 +22,7 @@ export default defineChannel({
           slack: host.slack,
           kv: host.kv,
           loadComments: (ticketKey) =>
-            fetchTicketComments((toolName, args) => host.mcp.callTool("jira", toolName, args), ticketKey),
+            fetchTicketComments(jiraReadCaller(host.mcp), ticketKey),
         });
         return Response.json(result, { status: 202 });
       },
