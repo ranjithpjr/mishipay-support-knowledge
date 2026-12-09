@@ -25,7 +25,7 @@ On 9 Dec 2026 (Asia/Calcutta) comments were read on closed SRV tickets for the o
 
 | Organization | Closed tickets whose comments were requested | Had at least one comment | Newest 10 comments only |
 | --- | ---: | ---: | ---: |
-| Flying Tiger | 6,583 of 10,368 | 6,235 | 130 |
+| Flying Tiger | 7,376 of 10,368 | 7,028 | 169 |
 | MishiPay | 1,369 of 1,369 | 1,109 | 14 |
 | eventnetwork.com | 725 of 725 | 717 | 102 |
 | Grandiose | 587 | 562 | 24 |
@@ -37,9 +37,9 @@ On 9 Dec 2026 (Asia/Calcutta) comments were read on closed SRV tickets for the o
 | Paradies | 98 of 98 | 98 | 7 |
 | My Saloon | 92 of 92 | 91 | 3 |
 
-**9,784** tickets had at least one comment, and those comment bodies were read. **770** tickets in the same queries had no comments. On the **345** tickets in the last column, Jira returned only the newest 10 comments, so older comments on those tickets were not read.
+**10,577** tickets had at least one comment, and those comment bodies were read. **770** tickets in the same queries had no comments. On the **384** tickets in the last column, Jira returned only the newest 10 comments, so older comments on those tickets were not read.
 
-Flying Tiger slices that were read: every closed ticket created in 2024 (**2,113**); every closed ticket created in 2025 (**2,056**); every closed ticket created from 1 Jan 2026 through 30 Sep 2026 (**1,561**); and every closed ticket created from 1 Oct 2026 (**853**, keys SRV-123483 through SRV-124749).
+Flying Tiger slices that were read: every closed ticket created from 1 Jan 2023 through 30 Sep 2023 (**793**); every closed ticket created in 2024 (**2,113**); every closed ticket created in 2025 (**2,056**); every closed ticket created from 1 Jan 2026 through 30 Sep 2026 (**1,561**); and every closed ticket created from 1 Oct 2026 (**853**, keys SRV-123483 through SRV-124749).
 
 Grandiose returned 587 closed tickets on this query. The table below still shows the earlier extract’s 627. MUJI returned 300. The table below still shows 299. Stellar returned 187. The table below still shows 186.
 
@@ -146,7 +146,7 @@ Names are the organization strings in Jira, including `Loves`, `eventnetwork.com
 
 - The 262 tickets in neither organization query. Their comments were not read.
 - The 2 non-Flying Tiger tickets that were not retrieved. Their comments were not read.
-- Flying Tiger comments not read: **3,785** closed tickets created before 1 Jan 2024 (2,951 in 2023, 529 in 2022, 234 in 2021, and 71 before 2021).
+- Flying Tiger comments not read: **2,992** closed tickets created before 1 Oct 2023 (2,158 from 1 Oct 2023 through 31 Dec 2023, 529 in 2022, 234 in 2021, and 71 before 2021).
 - Comments not read for every organization other than Flying Tiger, MishiPay, `eventnetwork.com`, Grandiose, DubaiDutyFree, MUJI, Stellar, Flying tiger Azdea, MLSE, Paradies, and My Saloon. That includes Virgin (85), Walmart (82), Kiko Milano (81), Hudson (77), Eroski (58), seventh heaven (57), Eighteen degrees (53), Carters (50), Nude Foods Market (50), Loves (48), Avolta HMS host (46), The Florist (39), Vengo (39), Pantree (33), Imtiaz Al Arabia Co (32), Natures Lab (25), and every smaller organization in the table above.
 - Operational fixes on any page that does not quote a comment or root-cause field.
 - Flying Tiger category totals, which do not add up to 10,368.

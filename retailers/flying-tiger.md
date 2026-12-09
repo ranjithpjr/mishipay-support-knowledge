@@ -45,7 +45,7 @@ Most ServiceNow copies in the recent sample are closed as Done without a written
 
 ## Comment pass, 9 Dec 2026 (Asia/Calcutta)
 
-Jira still has **10,368** closed Flying Tiger tickets. Comments were read on **6,583** of them, in three slices.
+Jira still has **10,368** closed Flying Tiger tickets. Comments were read on **7,376** of them, in four slices.
 
 First slice, **1,961** tickets:
 
@@ -87,7 +87,23 @@ Counts here are inside the 2,113.
 - **Dashboard and worker access.** On 32 tickets a comment says the users were created and that the worker id and PIN were on the ticket ([SRV-117194](https://mishipay.atlassian.net/browse/SRV-117194)). Those ids and PINs are not copied here. On 8 tickets a comment says the named worker ids were disabled ([SRV-116552](https://mishipay.atlassian.net/browse/SRV-116552)). The ids are not copied here. On 9 tickets a comment says the dashboard was updated and asks the store to verify ([SRV-116243](https://mishipay.atlassian.net/browse/SRV-116243)). [SRV-114880](https://mishipay.atlassian.net/browse/SRV-114880): the Norway Stripe payout of 266.50 was visible on the dashboard.
 - **Degraded performance.** [SRV-115075](https://mishipay.atlassian.net/browse/SRV-115075): a comment says there was a store-wide performance problem the day before and that it has been resolved. It does not describe the change.
 
-Not read: **3,785** closed tickets created before 1 Jan 2024.
+### Fourth slice (January–September 2023)
+
+Every closed ticket created from 1 Jan 2023 through 30 Sep 2023: **793** (145 in January–March, 158 in April–June, 490 in July–September). All **793** had at least one comment. On **39** tickets only the newest 10 comments were returned.
+
+Counts here are inside the 793.
+
+- **Newer cash-desk application.** On 20 tickets a comment says a newer application was deployed. [SRV-111964](https://mishipay.atlassian.net/browse/SRV-111964): shift open and shift close is fixed, and no incidents were reported after the deployment. [SRV-111929](https://mishipay.atlassian.net/browse/SRV-111929): the communication between the device and the payment terminal was shortened so that failure should not recur. [SRV-112003](https://mishipay.atlassian.net/browse/SRV-112003): the white screen flashing was not seen after the deployment. [SRV-112253](https://mishipay.atlassian.net/browse/SRV-112253): the new application was deployed for the white screen and the app crash, and the store was asked to confirm. [SRV-112215](https://mishipay.atlassian.net/browse/SRV-112215): the new application was deployed for frequent cash-desk crashes, and the ticket was closed with a request to write if the crashes continued. [SRV-112124](https://mishipay.atlassian.net/browse/SRV-112124): the comment says the new application fixed the issue. That ticket has 14 comments, and only the newest 10 were returned.
+- **Payment taken, till did not close.** [SRV-111383](https://mishipay.atlassian.net/browse/SRV-111383): the self-checkout would not close the purchase after the payment had gone through. The comment says a fix was applied. It also says the root-cause analysis and the corrective action were still in progress. The comments do not describe the change.
+- **Refund window.** Cash-desk and kiosk refunds by scanning the QR code are for orders from the last 24 hours. An older order shows “item not found” on that scan, and the comment says to refund it from the dashboard ([SRV-112260](https://mishipay.atlassian.net/browse/SRV-112260)). The same comment says a card payment at the cash desk refunds to the original source and that this is working. [SRV-112247](https://mishipay.atlassian.net/browse/SRV-112247): a comment says they are working on refunds by QR code no matter how old the order is. It does not say that change was finished.
+- **Poslog files.** On 52 tickets a comment says a file was reshipped. [SRV-111370](https://mishipay.atlassian.net/browse/SRV-111370): one poslog file for 22 May 2023 was missing and was reshipped. [SRV-112107](https://mishipay.atlassian.net/browse/SRV-112107): the files were reshipped, a comment says they were in Xia-tech’s error folder, and a later comment says they are in the done folder. This ticket has 19 comments, and only the newest 10 were returned.
+- **Staff discount.** [SRV-112115](https://mishipay.atlassian.net/browse/SRV-112115): the comment says the staff discount code is working as expected.
+- **Donation promotion.** [SRV-111309](https://mishipay.atlassian.net/browse/SRV-111309): the donation program setup was completed and would be active for the dates in the request, then disabled after the program ended.
+- **Stripe payout on the dashboard.** [SRV-111885](https://mishipay.atlassian.net/browse/SRV-111885): the dashboard was updated with Stripe payout information for Denmark, Great Britain, Sweden, and Norway, and the store was asked to validate.
+- **Printer cable.** [SRV-111437](https://mishipay.atlassian.net/browse/SRV-111437): the comment asks the store to unplug the printer cable, reconnect it, restart the device, and say whether printing works. A confirmation is not in the comments.
+- **Store QR.** [SRV-111840](https://mishipay.atlassian.net/browse/SRV-111840): the comment says the QR code is working on both Android and iOS, and asks whether the store still sees the problem.
+
+Not read: **2,992** closed tickets created before 1 Oct 2023 (2,158 from 1 Oct 2023 through 31 Dec 2023, 529 in 2022, 234 in 2021, and 71 before 2021).
 
 Counts in the first list below are inside the 1,961, not inside all 10,368. What those comments say:
 
